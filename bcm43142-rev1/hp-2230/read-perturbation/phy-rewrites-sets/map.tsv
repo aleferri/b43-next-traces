@@ -1,0 +1,43 @@
+input	read	baseline	value	status	changed	outputs
+phy:0x40c	3	10ad	d02c	ok	1	PHY 0x040c 10ad>902c @2
+phy:0x40b	3	2095	a294	ok	1	PHY 0x040b 2095>a294 @2
+phy:0x448	2	8100	cd00	ok	1	PHY 0x0448 8100>cd00 @1
+phy:0x4de	13	c00	ec00	ok	1	PHY 0x04de c00>ec00 @9
+phy:0x4d9	2	132a	d02a	ok	1	PHY 0x04d9 132a>d02a @1
+phy:0x939	2	10	ffd0	ok	1	PHY 0x0939 10>ffd0 @1
+phy:0x440	7	3c01	6c00	ok	1	PHY 0x0440 3c01>6c01 @6
+phy:0x50c	2	0	dfec	ok	1	PHY 0x050c 0>de00 @1
+phy:0x4a4	17	f0b4	dff4	ok	1	PHY 0x04a4 f0b4>dff4 @7
+phy:0x637	1	0	dfec	ok	1	PHY 0x0637 0>1fec
+phy:0x576	7	301f	b01e	ok	1	PHY 0x0576 301f>b01e @5
+phy:0x4b0	15	0	dfec	ok	1	PHY 0x04b0 0>d7ec @15
+phy:0x50c	4	0	dfec	ok	1	PHY 0x050c 0>de00 @2
+phy:0x4d0	12	74c0	d4c0	ok	1	PHY 0x04d0 74c0>f4c0 @11
+phy:0x4de	14	c00	ec00	ok	1	PHY 0x04de c00>ec00 @10
+phy:0x4a5	6	a12c	bfac	ok	1	PHY 0x04a5 a12c>a3ac @3
+phy:0x4a4	18	f0b4	dff4	ok	5	MMIO 0x0208/32 636a000>63a8000 @2; MMIO 0x0248/32 636c000>63aa000 @2; MMIO 0x0288/32 636e000>63ac000 @2; MMIO 0x02c8/32 6370000>63ae000 @2; PHY 0x04a4 f0b4>dff4 @8
+phy:0x50c	5	0	dfec	ok	5	MMIO 0x0208/32 636a000>63a8000 @2; MMIO 0x0248/32 636c000>63aa000 @2; MMIO 0x0288/32 636e000>63ac000 @2; MMIO 0x02c8/32 6370000>63ae000 @2; PHY 0x050c 0>de00 @3
+phy:0x4de	36	c00	ec00	ok	1	PHY 0x04de c00>ec00 @30
+phy:0x685	3	2000	a000	ok	1	PHY 0x0685 2000>a000 @1
+phy:0x576	14	701f	d01e	ok	1	PHY 0x0576 701f>d01e @12
+phy:0x576	12	701f	d01e	ok	1	PHY 0x0576 701f>f01e @11
+phy:0x576	11	701f	d01e	ok	1	PHY 0x0576 701f>d01f @10
+phy:0x4fa	3	0	dfec	ok	1	PHY 0x04fa 0>d0ec @2
+phy:0x939	5	810	e810	ok	1	PHY 0x0939 810>e810 @3
+phy:0x6da	23	afbf	afbe	ok	1	PHY 0x06da afbf>afbe @22
+phy:0x6a3	18	10	ffd0	ok	1	PHY 0x06a3 10>ffd0 @17
+phy:0x576	15	701f	d01e	ok	1	PHY 0x0576 701f>d01f @13
+phy:0x4d7	19	214d	a0ac	ok	1	PHY 0x04d7 214d>a0ac @16
+phy:0x4b1	4	0	dfec	ok	1	PHY 0x04b1 0>9fec @2
+phy:0x6da	24	afbf	afbe	ok	1	PHY 0x06da afbf>afbe @23
+phy:0x4fb	23	ffff	dffe	ok	1	PHY 0x04fb ffff>fffe @10
+phy:0x4b0	35	1400	dc00	ok	1	PHY 0x04b0 1400>d400 @34
+phy:0x44d	12	640b	45ca	ok	1	PHY 0x044d 640b>65ca @10
+phy:0x4de	40	c00	ec00	ok	5	MMIO 0x0208/32 636a000>63a8000 @2; MMIO 0x0248/32 636c000>63aa000 @2; MMIO 0x0288/32 636e000>63ac000 @2; MMIO 0x02c8/32 6370000>63ae000 @2; PHY 0x04de c00>ec00 @34
+phy:0x682	3	81	fe80	ok	5	MMIO 0x0208/32 636a000>63a8000 @2; MMIO 0x0248/32 636c000>63aa000 @2; MMIO 0x0288/32 636e000>63ac000 @2; MMIO 0x02c8/32 6370000>63ae000 @2; PHY 0x0682 81>fe80 @3
+phy:0x682	2	81	fe80	ok	5	MMIO 0x0208/32 636a000>63a8000 @2; MMIO 0x0248/32 636c000>63aa000 @2; MMIO 0x0288/32 636e000>63ac000 @2; MMIO 0x02c8/32 6370000>63ae000 @2; PHY 0x0682 81>fe81 @2
+phy:0x573	26	8	ffe8	ok	1	PHY 0x0573 8>ffe8 @26
+phy:0x5ea	1	3a	ff3a	ok	0	
+phy:0x4e5	31	1	dfed	ok	1	PHY 0x04e5 1>dfed @30
+phy:0x44c	20	192f	d12e	ok	5	MMIO 0x0208/32 636a000>63a8000 @2; MMIO 0x0248/32 636c000>63aa000 @2; MMIO 0x0288/32 636e000>63ac000 @2; MMIO 0x02c8/32 6370000>63ae000 @2; PHY 0x044c 192f>d92e @19
+phy:0xa32	2	7	ffe5	ok	1	PHY 0x0a32 7>ffe7 @1

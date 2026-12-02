@@ -1,0 +1,21 @@
+output	inputs	changed by (input: values)
+MMIO 0x0208/32	19	radio:0x218@4: ffde,5574,aa8b; radio:0x224@3: 5754,fdfe,a8ab; radio:0x23e@2: 77b8,8847; radio:0x23e@3: dd12; radio:0x242@17: 7f00,d5aa; radio:0x242@18: d5aa,2a55; radio:0x242@19: 7f00,d5aa,2a55; radio:0x242@20: 7f00,d5aa,2a55; radio:0x242@22: d9aa,7300; radio:0x247@7: ffff; radio:0x293@2: 8eee,2444,dbbb; radio:0x296@2: ada3; radio:0x296@3: f8f6,ada3,525c; radio:0x2c2@11: 7fff,d555; radio:0x2c2@7: 7fff,d555; radio:0x2c8@21: fe2e,5484,ab7b; radio:0x2c8@22: 5484,ab7b; radio:0x2c8@24: 5480,ab7f; radio:0x2ce@2: aaaa,5555,ffff
+MMIO 0x0248/32	19	radio:0x218@4: ffde,5574,aa8b; radio:0x224@3: 5754,fdfe,a8ab; radio:0x23e@2: 77b8,8847; radio:0x23e@3: dd12; radio:0x242@17: 7f00,d5aa; radio:0x242@18: d5aa,2a55; radio:0x242@19: 7f00,d5aa,2a55; radio:0x242@20: 7f00,d5aa,2a55; radio:0x242@22: d9aa,7300; radio:0x247@7: ffff; radio:0x293@2: 8eee,2444,dbbb; radio:0x296@2: ada3; radio:0x296@3: f8f6,ada3,525c; radio:0x2c2@11: 7fff,d555; radio:0x2c2@7: 7fff,d555; radio:0x2c8@21: fe2e,5484,ab7b; radio:0x2c8@22: 5484,ab7b; radio:0x2c8@24: 5480,ab7f; radio:0x2ce@2: aaaa,5555,ffff
+MMIO 0x0288/32	19	radio:0x218@4: ffde,5574,aa8b; radio:0x224@3: 5754,fdfe,a8ab; radio:0x23e@2: 77b8,8847; radio:0x23e@3: dd12; radio:0x242@17: 7f00,d5aa; radio:0x242@18: d5aa,2a55; radio:0x242@19: 7f00,d5aa,2a55; radio:0x242@20: 7f00,d5aa,2a55; radio:0x242@22: d9aa,7300; radio:0x247@7: ffff; radio:0x293@2: 8eee,2444,dbbb; radio:0x296@2: ada3; radio:0x296@3: f8f6,ada3,525c; radio:0x2c2@11: 7fff,d555; radio:0x2c2@7: 7fff,d555; radio:0x2c8@21: fe2e,5484,ab7b; radio:0x2c8@22: 5484,ab7b; radio:0x2c8@24: 5480,ab7f; radio:0x2ce@2: aaaa,5555,ffff
+MMIO 0x02c8/32	19	radio:0x218@4: ffde,5574,aa8b; radio:0x224@3: 5754,fdfe,a8ab; radio:0x23e@2: 77b8,8847; radio:0x23e@3: dd12; radio:0x242@17: 7f00,d5aa; radio:0x242@18: d5aa,2a55; radio:0x242@19: 7f00,d5aa,2a55; radio:0x242@20: 7f00,d5aa,2a55; radio:0x242@22: d9aa,7300; radio:0x247@7: ffff; radio:0x293@2: 8eee,2444,dbbb; radio:0x296@2: ada3; radio:0x296@3: f8f6,ada3,525c; radio:0x2c2@11: 7fff,d555; radio:0x2c2@7: 7fff,d555; radio:0x2c8@21: fe2e,5484,ab7b; radio:0x2c8@22: 5484,ab7b; radio:0x2c8@24: 5480,ab7f; radio:0x2ce@2: aaaa,5555,ffff
+MMIO 0x0224/32	6	radio:0x218@9: 5574,ffde,aa8b; radio:0x23e@3: 77b8; radio:0x242@19: 2a55; radio:0x2c2@11: 7fff,d555; radio:0x2c2@7: 2aaa; radio:0x2c8@22: fe2e
+MMIO 0x0228/32	6	radio:0x218@9: 5574,ffde,aa8b; radio:0x23e@3: 77b8; radio:0x242@19: 2a55; radio:0x2c2@11: 7fff,d555; radio:0x2c2@7: 2aaa; radio:0x2c8@22: fe2e
+RAD 0x0042	5	radio:0x242@17: 7f00,d5aa,2a55; radio:0x242@18: 7f00,d5aa,2a55; radio:0x242@19: 7f00,d5aa,2a55; radio:0x242@20: 7f00,d5aa,2a55; radio:0x242@22: d9aa,2655,7300
+RAD 0x0024	4	radio:0x224@11: fdfe,5754,a8ab; radio:0x224@3: 5754,fdfe,a8ab; radio:0x224@7: fdfe,5754,a8ab; radio:0x224@8: 5754,fdfe,a8ab
+RAD 0x00c8	4	radio:0x2c8@17: fe02,ab57,54a8; radio:0x2c8@21: fe2e,5484,ab7b; radio:0x2c8@22: 5484,ab7b,fe2e; radio:0x2c8@24: fe2a,5480,ab7f
+RAD 0x000a	2	radio:0x20a@1: aad4,ff81,552b; radio:0x20a@2: aad4,ff81,552b
+RAD 0x0018	2	radio:0x218@4: ffde,5574,aa8b; radio:0x218@9: 5574,ffde,aa8b
+RAD 0x003e	2	radio:0x23e@2: dd12,77b8,8847; radio:0x23e@3: dd12,77b8,8847
+RAD 0x0047	2	radio:0x247@1: aa9c,ffc9,5563; radio:0x247@7: ffff,5555,aaaa
+RAD 0x00c2	2	radio:0x2c2@11: 7fff,d555,2aaa; radio:0x2c2@7: 7fff,2aaa,d555
+RAD 0x00ce	2	radio:0x2ce@1: aaaa,ffff,5555; radio:0x2ce@2: aaaa,5555,ffff
+RAD 0x0034	1	radio:0x234@2: febe,5414,abeb
+RAD 0x0072	1	radio:0x272@5: 55ad,aa52,f8
+RAD 0x0093	1	radio:0x293@2: 8eee,2444,dbbb
+RAD 0x0096	1	radio:0x296@2: f8f6,525c,ada3
+RAD 0x00c7	1	radio:0x2c7@2: aaaa,5555,ffff

@@ -1,0 +1,26 @@
+output	inputs	changed by (input: values)
+MMIO 0x0208/32	3	mmio16:0x9f4@1: 0; phy:0x4a4@19: f0b0,f0b5,f0f4,f0b6,f094,f0a4,f1b4,f4b4,70b4,e0b4,d0b4; phy:0x682@4: 17f,fe81,1ff
+MMIO 0x0224/32	3	mmio16:0x9f4@1: 137,38; phy:0x4a4@19: f0b0,f0b5,f0f4,f0b6,f094,f0a4; phy:0x682@4: 40,17f,fe81,1ff
+MMIO 0x0228/32	3	mmio16:0x9f4@1: 137,38; phy:0x4a4@19: f0b0,f0b5,f0f4,f0b6,f094,f0a4; phy:0x682@4: 40,17f,fe81,1ff
+MMIO 0x0248/32	3	mmio16:0x9f4@1: 0; phy:0x4a4@19: f0b0,f0b5,f0f4,f0b6,f094,f0a4,f1b4,f4b4,70b4,e0b4,d0b4; phy:0x682@4: 17f,fe81,1ff
+MMIO 0x0288/32	3	mmio16:0x9f4@1: 0; phy:0x4a4@19: f0b0,f0b5,f0f4,f0b6,f094,f0a4,f1b4,f4b4,70b4,e0b4,d0b4; phy:0x682@4: 17f,fe81,1ff
+MMIO 0x02c8/32	3	mmio16:0x9f4@1: 0; phy:0x4a4@19: f0b0,f0b5,f0f4,f0b6,f094,f0a4,f1b4,f4b4,70b4,e0b4,d0b4; phy:0x682@4: 17f,fe81,1ff
+PHY 0x04d0	2	mmio16:0x9f4@1: f0,0,137,38; phy:0x4a4@19: 70b4,d0b4,b0b4
+PHY 0x043b	1	phy:0x4a4@19: 70b4,d0b4,b0b4
+PHY 0x044b	1	phy:0x4a4@19: 70b4,d0b4,b0b4
+PHY 0x0455	1	phy:0x4a4@19: 70b4,d0b4,b0b4
+PHY 0x0456	1	phy:0x4a4@19: 70b4,d0b4,b0b4
+PHY 0x0457	1	phy:0x4a4@19: 70b4,d0b4,b0b4
+PHY 0x046e	1	phy:0x4a4@19: 70b4,d0b4,b0b4
+PHY 0x0478	1	phy:0x4a4@19: 70b4,d0b4,b0b4
+PHY 0x04a4	1	phy:0x4a4@19: 70b4,d0b4,b0b4
+PHY 0x04a5	1	phy:0x4a4@19: 70b4,d0b4,b0b4
+PHY 0x04a7	1	phy:0x4a4@19: 70b4,d0b4,b0b4
+PHY 0x04b0	1	phy:0x4a4@19: 70b4,d0b4,b0b4
+PHY 0x04d7	1	phy:0x4d7@16: 8bef,deba
+PHY 0x04eb	1	phy:0x4eb@5: aab1,ffe4,554e
+PHY 0x0575	1	phy:0x4a4@19: 70b4,d0b4,b0b4
+PHY 0x0682	1	phy:0x682@4: 20,0,8,10,2,4,1,40,ff,fe,7f,100,17f,1ff
+PHY 0x06a3	1	phy:0x4a4@19: 70b4,d0b4,b0b4
+PHY 0x06da	1	phy:0x4a4@19: 70b4,d0b4,b0b4
+PHY 0x086d	1	phy:0x86d@2: ffff,5555,aaaa

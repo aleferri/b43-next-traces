@@ -1,0 +1,31 @@
+output	inputs	changed by (input: values)
+MMIO 0x0208/32	12	phy:0x4a4@16: 5a1e,f4b,a5e1; phy:0x4a4@19: 5a1e; phy:0x4d7@17: 8bef,7410,deba; phy:0x4de@7: 5955,f3ff,a6aa; phy:0x4de@8: f3ff; phy:0x4eb@4: 554e,ffe4,aab1; phy:0x4fb@18: 5555,0,aaaa; phy:0x50c@3: ffff,5555,aaaa; phy:0x682@4: ff7e,aa2b; phy:0x86d@1: 5555,ffff,aaaa; radio:0x2c6@1: 5555,ffff,aaaa; radio:0x2c7@1: aaaa,ffff,5555
+MMIO 0x0248/32	12	phy:0x4a4@16: 5a1e,f4b,a5e1; phy:0x4a4@19: 5a1e; phy:0x4d7@17: 8bef,7410,deba; phy:0x4de@7: 5955,f3ff,a6aa; phy:0x4de@8: f3ff; phy:0x4eb@4: 554e,ffe4,aab1; phy:0x4fb@18: 5555,0,aaaa; phy:0x50c@3: ffff,5555,aaaa; phy:0x682@4: ff7e,aa2b; phy:0x86d@1: 5555,ffff,aaaa; radio:0x2c6@1: 5555,ffff,aaaa; radio:0x2c7@1: aaaa,ffff,5555
+MMIO 0x0288/32	12	phy:0x4a4@16: 5a1e,f4b,a5e1; phy:0x4a4@19: 5a1e; phy:0x4d7@17: 8bef,7410,deba; phy:0x4de@7: 5955,f3ff,a6aa; phy:0x4de@8: f3ff; phy:0x4eb@4: 554e,ffe4,aab1; phy:0x4fb@18: 5555,0,aaaa; phy:0x50c@3: ffff,5555,aaaa; phy:0x682@4: ff7e,aa2b; phy:0x86d@1: 5555,ffff,aaaa; radio:0x2c6@1: 5555,ffff,aaaa; radio:0x2c7@1: aaaa,ffff,5555
+MMIO 0x02c8/32	12	phy:0x4a4@16: 5a1e,f4b,a5e1; phy:0x4a4@19: 5a1e; phy:0x4d7@17: 8bef,7410,deba; phy:0x4de@7: 5955,f3ff,a6aa; phy:0x4de@8: f3ff; phy:0x4eb@4: 554e,ffe4,aab1; phy:0x4fb@18: 5555,0,aaaa; phy:0x50c@3: ffff,5555,aaaa; phy:0x682@4: ff7e,aa2b; phy:0x86d@1: 5555,ffff,aaaa; radio:0x2c6@1: 5555,ffff,aaaa; radio:0x2c7@1: aaaa,ffff,5555
+MMIO 0x0224/32	2	phy:0x682@4: ff7e,55d4,aa2b; phy:0x86d@1: aaaa
+MMIO 0x0228/32	2	phy:0x682@4: ff7e,55d4,aa2b; phy:0x86d@1: aaaa
+PHY 0x04a4	2	phy:0x4a4@16: f4b,a5e1; phy:0x4a4@19: f4b,a5e1,5a1e
+PHY 0x04de	2	phy:0x4de@7: f3ff,a6aa; phy:0x4de@8: f3ff,5955,a6aa
+PHY 0x043b	1	phy:0x4a4@19: f4b,a5e1,5a1e
+PHY 0x044b	1	phy:0x4a4@19: f4b,a5e1,5a1e
+PHY 0x0455	1	phy:0x4a4@19: f4b,a5e1,5a1e
+PHY 0x0456	1	phy:0x4a4@19: f4b,a5e1,5a1e
+PHY 0x0457	1	phy:0x4a4@19: f4b,a5e1,5a1e
+PHY 0x046e	1	phy:0x4a4@19: f4b,a5e1,5a1e
+PHY 0x0478	1	phy:0x4a4@19: f4b,a5e1,5a1e
+PHY 0x04a5	1	phy:0x4a4@19: f4b,a5e1,5a1e
+PHY 0x04a7	1	phy:0x4a4@19: f4b,a5e1,5a1e
+PHY 0x04b0	1	phy:0x4a4@19: f4b,a5e1,5a1e
+PHY 0x04d0	1	phy:0x4a4@19: f4b,a5e1,5a1e
+PHY 0x04d7	1	phy:0x4d7@17: 8bef,7410,deba
+PHY 0x04eb	1	phy:0x4eb@4: 554e,ffe4,aab1
+PHY 0x04fb	1	phy:0x4fb@18: 5555,0,aaaa
+PHY 0x050c	1	phy:0x50c@3: ffff,5555,aaaa
+PHY 0x0575	1	phy:0x4a4@19: f4b,a5e1,5a1e
+PHY 0x0682	1	phy:0x682@4: ff7e,55d4,aa2b
+PHY 0x06a3	1	phy:0x4a4@19: f4b,a5e1,5a1e
+PHY 0x06da	1	phy:0x4a4@19: f4b,a5e1,5a1e
+PHY 0x086d	1	phy:0x86d@1: 5555,ffff
+RAD 0x00c6	1	radio:0x2c6@1: 5555,ffff
+RAD 0x00c7	1	radio:0x2c7@1: ffff,5555

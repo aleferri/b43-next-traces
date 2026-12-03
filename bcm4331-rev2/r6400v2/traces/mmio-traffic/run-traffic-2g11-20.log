@@ -1,0 +1,20 @@
+Thu Dec  3 04:20:24 PM CET 2026
+Chanspec set to 0x100b
+Setting SSID: "test-ap"
+1
+11 (0x100b)
+7650
+sta0 linked
+	signal: -33 dBm
+	rx bitrate: 195.0 MBit/s MCS 23
+	tx bitrate: 195.0 MBit/s MCS 23
+rc trap=0
+[ 1047.121288] wl_mmio_trap: selftest passed: trapped, decoded, resumed
+[ 1047.121515] wl_mmio_trap: phys 08000000 is mapped at 89888000, 4/4 pages contiguous
+[ 1047.121548] wl_mmio_trap: window 0x08000000 at 89888000, 16384 bytes; autoarm=0: waiting for 'on'
+upload:   [  4]   0.00-20.01  sec   264 MBytes   111 Mbits/sec                  receiver
+download: [  4]   0.00-20.00  sec   294 MBytes   123 Mbits/sec                  receiver
+rc rmmod=0
+[ 1123.291288] wl_mmio_trap: unloaded (emulated 2417787, dd 0, foreign 4839, drops 0)
+Thu Dec  3 04:21:46 PM CET 2026
+-rw-rw-r-- 1 egc egc 67698232 Dec  3 16:21 /home/egc/dev/r6400v2-wl-diag/mmio-20261203/traffic-2g11-20.bin

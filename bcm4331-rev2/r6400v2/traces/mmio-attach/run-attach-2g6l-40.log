@@ -1,0 +1,33 @@
+Thu Dec  3 04:16:10 PM CET 2026
+DD-WRT v3.0-r66097M Community Build (c) 2026 NewMedia-NET GmbH
+Release: 11/12/26
+Board: Netgear R6400 v2
+rc rmmod=0
+trap waiting
+DD-WRT v3.0-r66097M Community Build (c) 2026 NewMedia-NET GmbH
+Release: 11/12/26
+Board: Netgear R6400 v2
+rc wl=0
+rc trap=0
+[  786.776511] wl_mmio_trap: unloaded (emulated 65521, dd 0, foreign 3456, drops 0)
+[  790.936693] wl_mmio_trap: selftest passed: trapped, decoded, resumed
+[  795.128540] wl_mmio_trap: phys 08000000 is mapped at 89888000, 4/4 pages contiguous
+[  795.128574] wl_mmio_trap: window 0x08000000 at 89888000, 16384 bytes; trapping
+rc ap=0
+rc bwcap=0
+Chanspec set to 0x1808
+rc ch=0
+rc up=0
+Setting SSID: "test-ap"
+rc ssid=0
+rc bss=0
+on: 6l (0x1808)
+radio down
+nas running: [6981]
+DD-WRT v3.0-r66097M Community Build (c) 2026 NewMedia-NET GmbH
+Release: 11/12/26
+Board: Netgear R6400 v2
+rc rmmod=0
+[  828.671230] wl_mmio_trap: unloaded (emulated 73705, dd 0, foreign 2847, drops 0)
+Thu Dec  3 04:16:51 PM CET 2026
+-rw-rw-r-- 1 egc egc 2064020 Dec  3 16:16 /home/egc/dev/r6400v2-wl-diag/mmio-20261203/attach-2g6l-40.bin

@@ -26,8 +26,13 @@ driver's own accesses, the ucode's and DMA are not in it.
 - The two uploads of the two ucodes are gap records, as in `../efw-full`:
   10786 words of the PSM's and 2168 of the PSM-X's each time. The other
   8739 records are all there.
-- From `seq` 0x39e9 the ring filled 33 times: 86414 records dropped in all.
-  Each `# dropped N records, ring full` line marks a hole of N accesses.
+- The ring held 16384 records, and filled 33 times: 86414 records dropped
+  in all. The `# dropped N records, ring full` lines, after the second
+  upload's PSM gap record, stand where the reader noticed the drops, not
+  where they happened: each hole is a ring later, before `seq` 0x79e9 to
+  0x7f29, in the PHY init. The only two table ID writes (PHY 0x0d) of the
+  trace without the offset write after them, at 0x7ae4 and 0x7d06, are right
+  before two of those holes.
 - Only the d11 window was watched; no other window appears.
 - The 9 lines with value `--------` are `STRH lr` to `d11+54a` (pc
   0x24330e): the tracer records the value of r0-r12 only.

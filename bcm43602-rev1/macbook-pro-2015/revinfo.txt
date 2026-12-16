@@ -1,0 +1,10 @@
+vendorid 0x14e4
+deviceid 0x43ba
+chipnum 0xaa52
+chiprev 1
+corerev 49
+phyrev 18
+radio 2069
+radiorev 7
+bus pcie
+source macOS VFIO attach trace, not the wl tool

@@ -6,8 +6,9 @@
   `srom.txt` holds the 220 words, with the MAC address replaced (see below).
 - **Host:** an x86 desktop (Ivy Bridge, per the trace's `PCIDEV` lines). The card is at 04:00.0, BAR0 0xf7300000,
   and `wl` maps 16 KiB of it.
-- **Driver:** the x86 hybrid `wl`. The trace does not record its version; it uploads ucode 832.122. The chip was
-  not cold: before its upload, `wl` read the revision of ucode 986.137 from SHM, left there by an earlier load.
+- **Driver:** the x86 hybrid `wl` 6.30.223.248, with ucode 832.122 (`wl-revinfo.txt`, from `WLC_GET_REVINFO`, as
+  `wl revinfo` asks for it). The chip was not cold: before its upload, `wl` read the revision of ucode 986.137
+  from SHM, left there by an earlier load.
 - **Tool:** the kernel's mmiotrace. The original has no `Lost` events.
 
 ## What the trace holds

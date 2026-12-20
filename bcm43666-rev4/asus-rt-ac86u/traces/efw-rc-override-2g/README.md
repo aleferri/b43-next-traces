@@ -32,12 +32,45 @@ What these runs add to the 5 GHz set: the 40 MHz points from the `a` runs,
 and the ends of the 20 MHz range from the two scans. At 20 MHz the 2.4 GHz
 RAD 0x37 follows another rule than at 5 GHz.
 
+## Sweep 2: K = ±96 to ±160 (`a` runs)
+
+Captured on 2026-12-20, 11:43 to 11:57 (PC time), with the same safety
+steps as the 5 GHz sweep 2 (timeline and the internet-check stops are in
+`../../../../bcm43664-rev4/asus-rt-ac86u/traces/efw-rc-override-5g/README.md`).
+Each run: firmware boot, `iw` TX power 2 dBm, then fixed 0 mBm (`iw` shows
+0.00 dBm), then 2 AP starts at 0 dBm, `hw_mode g`, each stopped right after
+`AP-ENABLED`: channel 1 `[HT40+]` (`iw` shows 20 MHz, center 2412 MHz) and
+channel 11 `[HT40-]` (40 MHz, center 2452 MHz). hostapd as in the 5 GHz
+sweep 2. Every run has 15 `# override` lines, and in every line
+given - real = K. "d2 seen" is 0x87f (given) - 0x87e per calibration.
+
+| run | K | d2 seen | what it supports (b43-next work) |
+|---|---|---|---|
+| `a-160-24` | -160 | 381-389 | 20 and 40 MHz rule check |
+| `a-144-24` | -144 | 395-405 | 20 and 40 MHz rule check; 40 MHz band check |
+| `a-128-24` | -128 | 414-419 | as `a-144-24` |
+| `a-112-24` | -112 | 430-437 | as `a-144-24` |
+| `a-96-24` | -96 | 446-450 | as `a-144-24` |
+| `a96-24` | +96 | 637-643 | as `a-144-24` |
+| `a112-24` | +112 | 653-662 | 20 and 40 MHz rule check |
+| `a128-24` | +128 | 670-677 | 20 and 40 MHz rule check |
+| `a144-24` | +144 | 686-693 | 20 and 40 MHz rule check |
+| `a160-24` | +160 | 701-707 | 20 and 40 MHz rule check; at 20 MHz, d2 704 gives RAD 0xed [5:0] = 37 |
+
+Band check (b43-next analysis): at 40 MHz, 25 d2 values in 395-637 were
+seen from both radios, with no difference in any field. The 2.4 GHz RAD
+0x37 at 20 MHz follows its own rule in these runs too.
+
 ## Not here
 
-They stay local because of their size: passive scans at K = -160 to +160
-in steps of 16, K=0 included (21 runs, about 16 MB each compressed), the `a` runs
-at K = -72, -56, -40, -24, -8, 8, 24, 40, 56 (9 runs, about 2.4 MB each), and
-`a0p-24`, a K=0 test of the power setting.
+They stay local because of their size or because they add nothing new.
+First sweep: passive scans at K = -160 to +160 in steps of 16, K=0
+included (21 runs, about 16 MB each compressed), the `a` runs at K = -72,
+-56, -40, -24, -8, 8, 24, 40, 56 (9 runs, about 2.4 MB each), and
+`a0p-24`, a K=0 test of the power setting. Sweep 2: `a176-24-fail3`, the
+K=+176 run that the internet check stopped in the firmware boot step. It
+has only the calibration of the first `up`, before any AP start. No AP run
+at K = -176 or +176 was made on this radio.
 
 ## Values set to 0
 

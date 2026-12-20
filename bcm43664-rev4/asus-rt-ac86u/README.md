@@ -6,3 +6,17 @@ with NVRAM variants are in `traces/efw-nvram-5g`.
 
 Device, firmware, capture method and the values set to 0 are the same for
 both radios of the router: `../../bcm43666-rev4/asus-rt-ac86u/README.md`.
+
+## devid sweep
+
+`devid-sweep.txt`: one firmware boot of this radio for each `1:devid` from
+0x4300 to 0x43ff (`W43xx` = devid 0x43xx; all other keys as
+`../../bcm43666-rev4/asus-rt-ac86u/nvram/base.txt`, where `1:devid` is
+0x43c5). Each line has the channels that the firmware gives to
+`brcmfmac`, from `iw phy info` (`enabled` = not disabled). Firmware: the
+patched 10.28.2 image of the NVRAM runs, as the scripts put it in place (not
+checked again at the time of the sweep). No trace was read. 256 of 256 boots
+worked. Result: 195 IDs
+give 2.4 GHz only, 22 give 5 GHz only and 39 give both bands. In the 4366
+range (0x4360-0x436f, 0x43c0-0x43cf) only 0x4367, 0x43c0, 0x43c3 and 0x43ca
+give both bands, and 0x43c2, 0x43c5 and 0x43cc give 5 GHz only.

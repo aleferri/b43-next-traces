@@ -1,0 +1,47 @@
+== firmware boot, build/efw/override/ovr-k8.bin
+12:49:06 head  pending  dropped  skipped  
+== phy into netns t
+12:49:17 head 1047 pending 0 dropped 0 skipped 13530 waits    0, the longest 0 polls
+Interface wl1-ap0
+	type managed
+== txpower 2 dBm
+12:49:23 head 98095 pending 0 dropped 0 skipped 27060 waits    1846, the longest 690561 polls
+	channel 36 (5180 MHz), width: 20 MHz, center1: 5180 MHz
+	txpower 2.00 dBm
+== hostapd ch 36 [SHORT-GI-20] 
+12:49:28 head 98095 pending 0 dropped 0 skipped 27060 waits    1846, the longest 690561 polls
+1796561370.240044: wl1-ap0: interface state COUNTRY_UPDATE->ENABLED
+1796561370.240082: wl1-ap0: AP-ENABLED 
+	channel 36 (5180 MHz), width: 20 MHz, center1: 5180 MHz
+	txpower 2.00 dBm
+== hostapd ch 36 [HT40+][SHORT-GI-20][SHORT-GI-40] 
+12:49:48 head 334233 pending 0 dropped 0 skipped 54120 waits    5787, the longest 690561 polls
+1796561390.622949: wl1-ap0: interface state COUNTRY_UPDATE->ENABLED
+1796561390.622987: wl1-ap0: AP-ENABLED 
+	channel 36 (5180 MHz), width: 40 MHz, center1: 5190 MHz
+	txpower 2.00 dBm
+== hostapd ch 36 [HT40+][SHORT-GI-20][SHORT-GI-40] vht80
+12:50:09 head 591405 pending 0 dropped 0 skipped 81180 waits    9745, the longest 690561 polls
+1796561412.348818: wl1-ap0: interface state COUNTRY_UPDATE->ENABLED
+1796561412.348855: wl1-ap0: AP-ENABLED 
+	channel 36 (5180 MHz), width: 80 MHz, center1: 5210 MHz
+	txpower 2.00 dBm
+== hostapd stop
+12:50:30 head 917331 pending 32 dropped 0 skipped 108240 waits    14715, the longest 690561 polls
+== status
+12:50:35 head 926264 pending 0 dropped 0 skipped 108240 waits    14715, the longest 690561 polls
+dropped  0
+skipped  108240
+override 21 loads given another value
+== unbind
+12:50:35 head 926264 pending 0 dropped 0 skipped 108240 waits    14715, the longest 690561 polls
+ring not readable
+device   0001:01:00.0
+ring     0x312180
+-- BAR2 not read: no driver bound
+== end
+12:50:36 head  pending  dropped  skipped  
+[  903.556618] brcmfmac: brcmf_c_preinit_dcmds: Firmware: BCM43666/4 wl0: Nov  5 2018 03:19:56 version 10.28.2 (r769115) FWID 01-d2cbb8fd
+[  970.443670] leds brcmfmac-phy1: Setting an LED's brightness failed (-5)
+[  995.356348] brcmfmac: brcmf_c_preinit_dcmds: Firmware: BCM43664/4 wl0: Nov  5 2018 03:19:56 version 10.28.2 (r769115) FWID 01-d2cbb8fd
+[ 1083.643563] leds brcmfmac-phy2: Setting an LED's brightness failed (-5)

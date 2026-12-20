@@ -1,0 +1,35 @@
+== 07:55:40 firmware boot, ../../build/efw/override/ovr-k0.bin
+18:54:11 head  pending  dropped  skipped  
+== 07:55:51 phy into netns t, station up
+18:54:21 head 1048 pending 0 dropped 0 skipped 13530 waits    0, the longest 0 polls
+Interface wl1-sta
+	type managed
+== 07:55:57 passive scan 1
+18:54:27 head 98110 pending 0 dropped 0 skipped 27060 waits    1834, the longest 41925 polls
+19
+== 07:56:03 passive scan 2
+18:54:33 head 577385 pending 0 dropped 0 skipped 40590 waits    6131, the longest 515343 polls
+21
+== 07:56:08 passive scan 3
+18:54:39 head 1058512 pending 0 dropped 0 skipped 54120 waits    10479, the longest 1450883 polls
+21
+== 07:56:14 passive scan 4
+18:54:45 head 1537769 pending 0 dropped 0 skipped 67650 waits    14759, the longest 1450883 polls
+21
+== 07:56:20 status
+18:54:51 head 2016717 pending 0 dropped 0 skipped 81180 waits    19037, the longest 1450883 polls
+dropped  0
+skipped  81180
+override 15 loads given another value
+== 07:56:20 unbind
+18:54:51 head 2016717 pending 0 dropped 0 skipped 81180 waits    19037, the longest 1450883 polls
+ring not readable
+device   0001:01:00.0
+ring     0x312180
+-- BAR2 not read: no driver bound
+== 07:56:22 end
+18:54:52 head  pending  dropped  skipped  
+[22829.176259] brcmfmac: brcmf_c_preinit_dcmds: Firmware: BCM43664/4 wl0: Nov  5 2018 03:19:56 version 10.28.2 (r769115) FWID 01-d2cbb8fd
+[22874.633563] leds brcmfmac-phy10: Setting an LED's brightness failed (-5)
+[22899.876413] brcmfmac: brcmf_c_preinit_dcmds: Firmware: BCM43664/4 wl0: Nov  5 2018 03:19:56 version 10.28.2 (r769115) FWID 01-d2cbb8fd
+[22939.713567] leds brcmfmac-phy11: Setting an LED's brightness failed (-5)

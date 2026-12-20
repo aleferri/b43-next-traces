@@ -1,0 +1,42 @@
+== firmware boot, build/efw/override/ovr-k0.bin
+12:47:35 head  pending  dropped  skipped  
+== phy into netns t
+12:47:45 head 1013 pending 0 dropped 0 skipped 13530 waits    0, the longest 0 polls
+Interface wl0-ap0
+	type managed
+== txpower 2 dBm
+12:47:52 head 92480 pending 0 dropped 0 skipped 27060 waits    1675, the longest 51610 polls
+	channel 1 (2412 MHz), width: 20 MHz, center1: 2412 MHz
+	txpower 2.00 dBm
+== hostapd ch 1 [SHORT-GI-20] 
+12:47:57 head 92480 pending 0 dropped 0 skipped 27060 waits    1675, the longest 51610 polls
+1796561279.404817: wl0-ap0: interface state COUNTRY_UPDATE->ENABLED
+1796561279.404854: wl0-ap0: AP-ENABLED 
+	channel 1 (2412 MHz), width: 20 MHz, center1: 2412 MHz
+	txpower 2.00 dBm
+== hostapd ch 1 [HT40+][SHORT-GI-20] 
+12:48:17 head 317005 pending 0 dropped 0 skipped 54120 waits    5408, the longest 631648 polls
+1796561300.012172: wl0-ap0: interface state COUNTRY_UPDATE->ENABLED
+1796561300.012212: wl0-ap0: AP-ENABLED 
+	channel 1 (2412 MHz), width: 20 MHz, center1: 2412 MHz
+	txpower 2.00 dBm
+== hostapd stop
+12:48:37 head 679272 pending 0 dropped 0 skipped 81180 waits    11514, the longest 631648 polls
+== status
+12:48:42 head 686865 pending 0 dropped 0 skipped 81180 waits    11514, the longest 631648 polls
+dropped  0
+skipped  81180
+override 15 loads given another value
+== unbind
+12:48:42 head 686865 pending 0 dropped 0 skipped 81180 waits    11514, the longest 631648 polls
+ring not readable
+device   0000:01:00.0
+ring     0x312180
+-- BAR2 not read: no driver bound
+== end
+12:48:43 head  pending  dropped  skipped  
+[  741.056871] brcmfmac: brcmf_c_preinit_dcmds: Firmware: BCM43664/4 wl0: Nov  5 2018 03:19:56 version 10.28.2 (r769115) FWID 01-d2cbb8fd
+[  827.393588] leds brcmfmac-phy0: Setting an LED's brightness failed (-5)
+[  827.400807] leds brcmfmac-phy0: Setting an LED's brightness failed (-5)
+[  903.556618] brcmfmac: brcmf_c_preinit_dcmds: Firmware: BCM43666/4 wl0: Nov  5 2018 03:19:56 version 10.28.2 (r769115) FWID 01-d2cbb8fd
+[  970.443670] leds brcmfmac-phy1: Setting an LED's brightness failed (-5)

@@ -1,0 +1,59 @@
+== 09:52:13 firmware boot, ../../build/efw/override/ovr-k-176.bin
+13:50:01 head  pending  dropped  skipped  
+== 09:52:23 phy into netns t, station up
+13:50:12 head 1013 pending 0 dropped 0 skipped 13530 waits    0, the longest 0 polls
+Interface wl0-sta
+	type managed
+== 09:52:29 passive scan 1
+13:50:18 head 90433 pending 0 dropped 0 skipped 27060 waits    1651, the longest 138975 polls
+17
+== 09:52:35 passive scan 2
+13:50:24 head 422179 pending 0 dropped 0 skipped 40590 waits    4674, the longest 453773 polls
+20
+== 09:52:40 passive scan 3
+13:50:28 head 754619 pending 0 dropped 0 skipped 54120 waits    7747, the longest 453773 polls
+22
+== 09:52:46 passive scan 4
+13:50:34 head 1086561 pending 0 dropped 0 skipped 67650 waits    10737, the longest 453773 polls
+24
+== 09:52:51 passive scan 5
+13:50:39 head 1421185 pending 0 dropped 0 skipped 81180 waits    13819, the longest 1365320 polls
+24
+== 09:52:56 passive scan 6
+13:50:44 head 1753411 pending 0 dropped 0 skipped 94710 waits    16881, the longest 1400701 polls
+24
+== 09:53:00 passive scan 7
+13:50:49 head 2085499 pending 0 dropped 0 skipped 108240 waits    19957, the longest 1400701 polls
+23
+== 09:53:05 passive scan 8
+13:50:54 head 2417732 pending 0 dropped 0 skipped 121770 waits    22996, the longest 1400701 polls
+22
+== 09:53:10 passive scan 9
+13:50:59 head 2752110 pending 0 dropped 0 skipped 135300 waits    26050, the longest 1400701 polls
+21
+== 09:53:15 passive scan 10
+13:51:03 head 3083841 pending 0 dropped 0 skipped 148830 waits    29058, the longest 1400701 polls
+21
+== 09:53:21 passive scan 11
+13:51:09 head 3415887 pending 0 dropped 0 skipped 162360 waits    32057, the longest 1400701 polls
+17
+== 09:53:27 passive scan 12
+13:51:15 head 3747765 pending 0 dropped 0 skipped 175890 waits    35077, the longest 1400701 polls
+17
+== 09:53:32 status
+13:51:20 head 4079359 pending 0 dropped 0 skipped 189420 waits    38102, the longest 1400701 polls
+dropped  0
+skipped  189420
+override 39 loads given another value
+== 09:53:32 unbind
+13:51:20 head 4079359 pending 0 dropped 0 skipped 189420 waits    38102, the longest 1400701 polls
+ring not readable
+device   0000:01:00.0
+ring     0x312180
+-- BAR2 not read: no driver bound
+== 09:53:33 end
+13:51:21 head  pending  dropped  skipped  
+[ 4557.636246] brcmfmac: brcmf_c_preinit_dcmds: Firmware: BCM43666/4 wl0: Nov  5 2018 03:19:56 version 10.28.2 (r769115) FWID 01-d2cbb8fd
+[ 4637.093894] leds brcmfmac-phy45: Setting an LED's brightness failed (-5)
+[ 4650.116257] brcmfmac: brcmf_c_preinit_dcmds: Firmware: BCM43666/4 wl0: Nov  5 2018 03:19:56 version 10.28.2 (r769115) FWID 01-d2cbb8fd
+[ 4728.663570] leds brcmfmac-phy46: Setting an LED's brightness failed (-5)

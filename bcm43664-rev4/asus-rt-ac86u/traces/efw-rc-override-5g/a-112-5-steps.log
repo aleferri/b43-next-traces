@@ -1,0 +1,60 @@
+== firmware boot, ../../build/efw/override/ovr-k-112.bin
+13:26:02 head  pending  dropped  skipped  
+== phy into netns t
+13:26:13 head 1047 pending 0 dropped 0 skipped 13530 waits    0, the longest 0 polls
+Interface wl1-ap0
+	type managed
+== txpower 2 dBm
+13:26:19 head 98103 pending 0 dropped 0 skipped 27060 waits    1805, the longest 56019 polls
+	channel 36 (5180 MHz), width: 20 MHz, center1: 5180 MHz
+	txpower 2.00 dBm
+== txpower fixed 0 mBm
+13:26:24 head 98103 pending 0 dropped 0 skipped 27060 waits    1805, the longest 56019 polls
+	txpower 0.00 dBm
+== hostapd ch 36 [HT40+][SHORT-GI-20][SHORT-GI-40] 
+13:26:29 head 98103 pending 0 dropped 0 skipped 27060 waits    1805, the longest 56019 polls
+1796563591.453700: wl1-ap0: interface state COUNTRY_UPDATE->ENABLED
+1796563591.453737: wl1-ap0: AP-ENABLED 
+	channel 36 (5180 MHz), width: 40 MHz, center1: 5190 MHz
+	txpower 0.00 dBm
+11:17:45 stopped
+== hostapd ch 44 [HT40+][SHORT-GI-20][SHORT-GI-40] 
+13:26:50 head 301199 pending 0 dropped 0 skipped 54120 waits    5741, the longest 132113 polls
+1796563611.892133: wl1-ap0: interface state COUNTRY_UPDATE->ENABLED
+1796563611.892172: wl1-ap0: AP-ENABLED 
+	channel 44 (5220 MHz), width: 40 MHz, center1: 5230 MHz
+	txpower 0.00 dBm
+11:18:06 stopped
+== hostapd ch 36 [HT40+][SHORT-GI-20][SHORT-GI-40] vht80
+13:27:10 head 502538 pending 0 dropped 0 skipped 81180 waits    9643, the longest 132113 polls
+1796563632.776187: wl1-ap0: interface state COUNTRY_UPDATE->ENABLED
+1796563632.776224: wl1-ap0: AP-ENABLED 
+	channel 36 (5180 MHz), width: 80 MHz, center1: 5210 MHz
+	txpower 0.00 dBm
+11:18:26 stopped
+== hostapd ch 44 [HT40+][SHORT-GI-20][SHORT-GI-40] vht80
+13:27:31 head 750984 pending 0 dropped 0 skipped 108240 waits    14625, the longest 591787 polls
+1796563653.236189: wl1-ap0: interface state COUNTRY_UPDATE->ENABLED
+1796563653.236226: wl1-ap0: AP-ENABLED 
+	channel 44 (5220 MHz), width: 80 MHz, center1: 5210 MHz
+	txpower 0.00 dBm
+11:18:47 stopped
+== hostapd stop
+13:27:51 head 999475 pending 0 dropped 0 skipped 135300 waits    19591, the longest 591787 polls
+== status
+13:27:55 head 999475 pending 0 dropped 0 skipped 135300 waits    19591, the longest 591787 polls
+dropped  0
+skipped  135300
+override 27 loads given another value
+== unbind
+13:27:55 head 999475 pending 0 dropped 0 skipped 135300 waits    19591, the longest 591787 polls
+ring not readable
+device   0001:01:00.0
+ring     0x312180
+-- BAR2 not read: no driver bound
+== end
+13:27:56 head  pending  dropped  skipped  
+[ 3085.486257] brcmfmac: brcmf_c_preinit_dcmds: Firmware: BCM43664/4 wl0: Nov  5 2018 03:19:56 version 10.28.2 (r769115) FWID 01-d2cbb8fd
+[ 3197.963654] leds brcmfmac-phy10: Setting an LED's brightness failed (-5)
+[ 3211.086211] brcmfmac: brcmf_c_preinit_dcmds: Firmware: BCM43664/4 wl0: Nov  5 2018 03:19:56 version 10.28.2 (r769115) FWID 01-d2cbb8fd
+[ 3323.623652] leds brcmfmac-phy11: Setting an LED's brightness failed (-5)

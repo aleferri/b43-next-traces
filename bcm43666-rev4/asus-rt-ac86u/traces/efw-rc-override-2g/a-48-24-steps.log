@@ -1,0 +1,46 @@
+== firmware boot, ../../build/efw/override/ovr-k-48.bin
+14:08:34 head  pending  dropped  skipped  
+== phy into netns t
+14:08:44 head 1013 pending 0 dropped 0 skipped 13530 waits    0, the longest 0 polls
+Interface wl0-ap0
+	type managed
+== txpower 2 dBm
+14:08:50 head 90419 pending 0 dropped 0 skipped 27060 waits    1660, the longest 368543 polls
+	channel 1 (2412 MHz), width: 20 MHz, center1: 2412 MHz
+	txpower 2.00 dBm
+== txpower fixed 0 mBm
+14:08:56 head 90419 pending 0 dropped 0 skipped 27060 waits    1660, the longest 368543 polls
+	txpower 0.00 dBm
+== hostapd ch 1 [HT40+][SHORT-GI-20] 
+14:09:01 head 90419 pending 0 dropped 0 skipped 27060 waits    1660, the longest 368543 polls
+1796566142.976019: wl0-ap0: interface state COUNTRY_UPDATE->ENABLED
+1796566142.976056: wl0-ap0: AP-ENABLED 
+	channel 1 (2412 MHz), width: 20 MHz, center1: 2412 MHz
+	txpower 0.00 dBm
+10:11:18 stopped
+== hostapd ch 11 [HT40-][SHORT-GI-20] 
+14:09:22 head 416955 pending 0 dropped 0 skipped 54120 waits    7748, the longest 368543 polls
+1796566163.468418: wl0-ap0: interface state COUNTRY_UPDATE->ENABLED
+1796566163.468455: wl0-ap0: AP-ENABLED 
+	channel 11 (2462 MHz), width: 40 MHz, center1: 2452 MHz
+	txpower 0.00 dBm
+10:11:39 stopped
+== hostapd stop
+14:09:42 head 607845 pending 0 dropped 0 skipped 81180 waits    11487, the longest 368543 polls
+== status
+14:09:45 head 607845 pending 0 dropped 0 skipped 81180 waits    11487, the longest 368543 polls
+dropped  0
+skipped  81180
+override 15 loads given another value
+== unbind
+14:09:46 head 607845 pending 0 dropped 0 skipped 81180 waits    11487, the longest 368543 polls
+ring not readable
+device   0000:01:00.0
+ring     0x312180
+-- BAR2 not read: no driver bound
+== end
+14:09:47 head  pending  dropped  skipped  
+[ 5682.496332] brcmfmac: brcmf_c_preinit_dcmds: Firmware: BCM43666/4 wl0: Nov  5 2018 03:19:56 version 10.28.2 (r769115) FWID 01-d2cbb8fd
+[ 5754.003571] leds brcmfmac-phy58: Setting an LED's brightness failed (-5)
+[ 5762.743046] brcmfmac: brcmf_c_preinit_dcmds: Firmware: BCM43666/4 wl0: Nov  5 2018 03:19:56 version 10.28.2 (r769115) FWID 01-d2cbb8fd
+[ 5834.213572] leds brcmfmac-phy59: Setting an LED's brightness failed (-5)

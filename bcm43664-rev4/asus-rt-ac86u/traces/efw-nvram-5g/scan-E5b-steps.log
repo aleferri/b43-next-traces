@@ -1,0 +1,18 @@
+== firmware boot, NVRAM E5b
+14:02:15 head  pending  dropped  skipped  
+== phy into netns t
+14:02:25 head 1013 pending 0 dropped 0 skipped 13530 waits    0, the longest 0 polls
+Interface wl1-sta
+	type managed
+== passive scan 1
+14:02:32 head 98172 pending 0 dropped 0 skipped 27060 waits    1847, the longest 736291 polls
+25
+== passive scan 2
+14:02:41 head 577595 pending 0 dropped 0 skipped 40590 waits    6176, the longest 736291 polls
+25
+== unbind
+14:02:50 head 1056921 pending 0 dropped 0 skipped 54120 waits    10495, the longest 736291 polls
+ring not readable
+device   0001:01:00.0
+ring     0x311f20
+-- BAR2 not read: no driver bound

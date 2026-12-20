@@ -1,0 +1,32 @@
+== firmware boot, NVRAM G1
+12:57:37 head  pending  dropped  skipped  
+== phy into netns t
+12:57:47 head 1013 pending 0 dropped 0 skipped 13530 waits    0, the longest 0 polls
+Interface wl0-ap0
+	type managed
+== txpower 2 dBm
+12:57:54 head 92313 pending 0 dropped 0 skipped 27060 waits    1680, the longest 39771 polls
+	channel 1 (2412 MHz), width: 20 MHz, center1: 2412 MHz
+	txpower 2.00 dBm
+== hostapd ch 1 [SHORT-GI-20] 
+12:57:59 head 92313 pending 0 dropped 0 skipped 27060 waits    1680, the longest 39771 polls
+1796561881.468220: wl0-ap0: interface state COUNTRY_UPDATE->ENABLED
+1796561881.468261: wl0-ap0: AP-ENABLED 
+	channel 1 (2412 MHz), width: 20 MHz, center1: 2412 MHz
+	txpower 2.00 dBm
+== hostapd ch 1 [HT40+][SHORT-GI-20] 
+12:58:19 head 314244 pending 41 dropped 0 skipped 54120 waits    5406, the longest 48683 polls
+1796561901.827943: wl0-ap0: interface state COUNTRY_UPDATE->ENABLED
+1796561901.827982: wl0-ap0: AP-ENABLED 
+	channel 1 (2412 MHz), width: 20 MHz, center1: 2412 MHz
+	txpower 2.00 dBm
+== hostapd stop
+12:58:39 head 680710 pending 9 dropped 0 skipped 81180 waits    11543, the longest 1479877 polls
+== unbind
+12:58:44 head 688041 pending 0 dropped 0 skipped 81180 waits    11543, the longest 1479877 polls
+ring not readable
+device   0000:01:00.0
+ring     0x311f20
+-- BAR2 not read: no driver bound
+== end
+12:58:45 head  pending  dropped  skipped  

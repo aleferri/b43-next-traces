@@ -1,0 +1,18 @@
+== firmware boot, NVRAM B13
+13:23:36 head  pending  dropped  skipped  
+== phy into netns t
+13:23:46 head 1013 pending 0 dropped 0 skipped 13530 waits    0, the longest 0 polls
+Interface wl1-sta
+	type managed
+== passive scan 1
+13:23:52 head 98131 pending 0 dropped 0 skipped 27060 waits    1847, the longest 760849 polls
+22
+== passive scan 2
+13:24:01 head 577427 pending 0 dropped 0 skipped 40590 waits    6207, the longest 760849 polls
+23
+== unbind
+13:24:10 head 1058712 pending 0 dropped 0 skipped 54120 waits    10660, the longest 760849 polls
+ring not readable
+device   0001:01:00.0
+ring     0x311f20
+-- BAR2 not read: no driver bound

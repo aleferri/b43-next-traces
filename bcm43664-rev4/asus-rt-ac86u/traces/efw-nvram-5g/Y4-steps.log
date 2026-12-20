@@ -1,0 +1,38 @@
+== firmware boot, NVRAM Y4
+13:54:11 head  pending  dropped  skipped  
+== phy into netns t
+13:54:22 head 1030 pending 0 dropped 0 skipped 13530 waits    0, the longest 0 polls
+Interface wl1-ap0
+	type managed
+== txpower 2 dBm
+13:54:28 head 98144 pending 0 dropped 0 skipped 27060 waits    1804, the longest 55683 polls
+	channel 36 (5180 MHz), width: 20 MHz, center1: 5180 MHz
+	txpower 2.00 dBm
+== hostapd ch 36 [SHORT-GI-20] 
+13:54:33 head 98144 pending 0 dropped 0 skipped 27060 waits    1804, the longest 55683 polls
+1796565274.957654: wl1-ap0: interface state COUNTRY_UPDATE->ENABLED
+1796565274.957693: wl1-ap0: AP-ENABLED 
+	channel 36 (5180 MHz), width: 20 MHz, center1: 5180 MHz
+	txpower 2.00 dBm
+== hostapd ch 36 [HT40+][SHORT-GI-20][SHORT-GI-40] 
+13:54:52 head 335260 pending 16 dropped 0 skipped 54120 waits    5756, the longest 729754 polls
+1796565295.386193: wl1-ap0: interface state COUNTRY_UPDATE->ENABLED
+1796565295.386228: wl1-ap0: AP-ENABLED 
+	channel 36 (5180 MHz), width: 40 MHz, center1: 5190 MHz
+	txpower 2.00 dBm
+== hostapd ch 36 [HT40+][SHORT-GI-20][SHORT-GI-40] vht80
+13:55:13 head 594473 pending 0 dropped 0 skipped 81180 waits    9681, the longest 729754 polls
+1796565316.039814: wl1-ap0: interface state COUNTRY_UPDATE->ENABLED
+1796565316.039854: wl1-ap0: AP-ENABLED 
+	channel 36 (5180 MHz), width: 80 MHz, center1: 5210 MHz
+	txpower 2.00 dBm
+== hostapd stop
+13:55:34 head 918104 pending 48 dropped 0 skipped 108240 waits    14656, the longest 729754 polls
+== unbind
+13:55:39 head 926790 pending 0 dropped 0 skipped 108240 waits    14656, the longest 729754 polls
+ring not readable
+device   0001:01:00.0
+ring     0x311f20
+-- BAR2 not read: no driver bound
+== end
+13:55:40 head  pending  dropped  skipped  

@@ -1,0 +1,284 @@
++ echo '== wl revinfo'
+== wl revinfo
++ wl -i eth2 revinfo
++ sed -E 's/([0-9a-fA-F]{2}:){5}[0-9a-fA-F]{2}/(mac)/g'
+wl: Unsupported
++ echo '== wl status'
+== wl status
++ wl -i eth2 status
++ sed -E 's/([0-9a-fA-F]{2}:){5}[0-9a-fA-F]{2}/(mac)/g'
+SSID: "cr42-test"
+Mode: Managed	RSSI: 0 dBm	SNR: 0 dB	noise: -92 dBm	Channel: 36
+BSSID: (mac)	Capability: ESS RRM 
+Supported Rates: [ 6(b) 9 12(b) 18 24(b) 36 48 54 ]
+VHT Capable:
+	Chanspec: 5GHz channel 36 20MHz (0xd024)
+	Primary channel: 36
+	HT Capabilities: 
+	Supported MCS : [ 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 ]
+	VHT Capabilities: 
+	Supported VHT (tx) Rates:
+		NSS: 1 MCS: 0-9
+		NSS: 2 MCS: 0-9
+	Supported VHT (rx) Rates:
+		NSS: 1 MCS: 0-9
+		NSS: 2 MCS: 0-9
+
++ echo '== wl counters'
+== wl counters
++ wl -i eth2 counters
++ sed -E 's/([0-9a-fA-F]{2}:){5}[0-9a-fA-F]{2}/(mac)/g'
+wl: Buffer too short
++ echo '== wl curpower'
+== wl curpower
++ wl -i eth2 curpower
++ sed -E 's/([0-9a-fA-F]{2}:){5}[0-9a-fA-F]{2}/(mac)/g'
+wl: Undefined error
++ echo '== wl chanspec'
+== wl chanspec
++ wl -i eth2 chanspec
++ sed -E 's/([0-9a-fA-F]{2}:){5}[0-9a-fA-F]{2}/(mac)/g'
+36 (0xd024)
++ echo '== wl rate'
+== wl rate
++ wl -i eth2 rate
++ sed -E 's/([0-9a-fA-F]{2}:){5}[0-9a-fA-F]{2}/(mac)/g'
+wl: Unsupported
++ echo '== wl dump ampdu'
+== wl dump ampdu
++ wl -i eth2 dump ampdu
++ sed -E 's/([0-9a-fA-F]{2}:){5}[0-9a-fA-F]{2}/(mac)/g'
+set: error parsing value "ampdu" as an integer for set of "dump"
+var	unrecognized name, type -h for help
+
++ echo '== wl dump bssinfo'
+== wl dump bssinfo
++ wl -i eth2 dump bssinfo
++ sed -E 's/([0-9a-fA-F]{2}:){5}[0-9a-fA-F]{2}/(mac)/g'
+set: error parsing value "bssinfo" as an integer for set of "dump"
+var	unrecognized name, type -h for help
+
++ echo '== wl assoclist'
+== wl assoclist
++ wl -i eth2 assoclist
++ sed -E 's/([0-9a-fA-F]{2}:){5}[0-9a-fA-F]{2}/(mac)/g'
+assoclist (mac)
++ echo '== wl dump rssi'
+== wl dump rssi
++ wl -i eth2 dump rssi
++ sed -E 's/([0-9a-fA-F]{2}:){5}[0-9a-fA-F]{2}/(mac)/g'
+set: error parsing value "rssi" as an integer for set of "dump"
+var	unrecognized name, type -h for help
+
++ echo '== wl dump wme'
+== wl dump wme
++ wl -i eth2 dump wme
++ sed -E 's/([0-9a-fA-F]{2}:){5}[0-9a-fA-F]{2}/(mac)/g'
+set: error parsing value "wme" as an integer for set of "dump"
+var	unrecognized name, type -h for help
+
++ echo '== dmesg'
+== dmesg
++ sed -E+  's/([0-9a-fA-F]{2}:){5}[0-9a-fA-F]{2}/(mac)/g'tail
+ -200
++ dmesg
+[    0.257600] PCI: scanning bus 0
+[    0.257743] PCI host bridge to bus 0000:00
+[    0.257766] pci_bus 0000:00: root bus resource [io  0x0000-0xffffffff]
+[    0.257780] pci_bus 0000:00: root bus resource [mem 0x00000000-0xffffffff]
+[    0.257794] pci_bus 0000:00: root bus resource [bus 00-ff]
+[    0.257828] pci 0000:00:00.0: [14e4:0800] type 00 class 0x050100
+[    0.257861] pci 0000:00:00.0: reg 0x10: [mem 0x18000000-0x18000fff]
+[    0.257890] pci 0000:00:00.0: reg 0x30: [mem 0x00000000-0x000007ff pref]
+[    0.258065] pci 0000:00:01.0: [14e4:050b] type 00 class 0xffffff
+[    0.258094] pci 0000:00:01.0: reg 0x10: [mem 0x18001000-0x18001fff]
+[    0.258110] pci 0000:00:01.0: reg 0x14: [mem 0x18002000-0x18002fff]
+[    0.258134] pci 0000:00:01.0: reg 0x30: [mem 0x00000000-0x000007ff pref]
+[    0.258285] pci 0000:00:02.0: [14e4:0502] type 00 class 0xffffff
+[    0.258310] pci 0000:00:02.0: reg 0x10: [mem 0x1802c000-0x1802cfff]
+[    0.258335] pci 0000:00:02.0: reg 0x30: [mem 0x00000000-0x000007ff pref]
+[    0.258492] pci 0000:00:03.0: [14e4:4715] type 00 class 0x020000
+[    0.258519] pci 0000:00:03.0: reg 0x10: [mem 0x18024000-0x18024fff]
+[    0.258544] pci 0000:00:03.0: reg 0x30: [mem 0x00000000-0x000007ff pref]
+[    0.258706] pci 0000:00:04.0: [14e4:4715] type 00 class 0x020000
+[    0.258731] pci 0000:00:04.0: reg 0x10: [mem 0x18025000-0x18025fff]
+[    0.258759] pci 0000:00:04.0: reg 0x30: [mem 0x00000000-0x000007ff pref]
+[    0.258913] pci 0000:00:05.0: [14e4:4715] type 00 class 0x020000
+[    0.258938] pci 0000:00:05.0: reg 0x10: [mem 0x18026000-0x18026fff]
+[    0.258963] pci 0000:00:05.0: reg 0x30: [mem 0x00000000-0x000007ff pref]
+[    0.259113] pci 0000:00:06.0: [14e4:4715] type 00 class 0x020000
+[    0.259139] pci 0000:00:06.0: reg 0x10: [mem 0x18027000-0x18027fff]
+[    0.259165] pci 0000:00:06.0: reg 0x30: [mem 0x00000000-0x000007ff pref]
+[    0.259323] pci 0000:00:07.0: [14e4:0501] type 00 class 0xffffff
+[    0.259349] pci 0000:00:07.0: reg 0x10: [mem 0x18012000-0x18012fff]
+[    0.259376] pci 0000:00:07.0: reg 0x30: [mem 0x00000000-0x000007ff pref]
+[    0.259516] pci 0000:00:08.0: [14e4:0501] type 00 class 0xffffff
+[    0.259542] pci 0000:00:08.0: reg 0x10: [mem 0x18013000-0x18013fff]
+[    0.259567] pci 0000:00:08.0: reg 0x30: [mem 0x00000000-0x000007ff pref]
+[    0.259703] pci 0000:00:09.0: [14e4:0510] type 00 class 0xffffff
+[    0.259727] pci 0000:00:09.0: reg 0x10: [mem 0x1800b000-0x1800bfff]
+[    0.259742] pci 0000:00:09.0: reg 0x14: [mem 0x1800c000-0x1800cfff]
+[    0.259764] pci 0000:00:09.0: reg 0x30: [mem 0x00000000-0x000007ff pref]
+[    0.259921] pci 0000:00:0a.0: [14e4:471a] type 00 class 0x0c0310
+[    0.259945] pci 0000:00:0a.0: reg 0x10: [mem 0x18022000-0x18022fff]
+[    0.259971] pci 0000:00:0a.0: reg 0x30: [mem 0x00000000-0x000007ff pref]
+[    0.260185] pci 0000:00:0a.1: [14e4:471a] type 00 class 0x0c0320
+[    0.260212] pci 0000:00:0a.1: reg 0x10: [mem 0x18021000-0x18021fff]
+[    0.260239] pci 0000:00:0a.1: reg 0x30: [mem 0x00000000-0x000007ff pref]
+[    0.260401] pci 0000:00:0b.0: [14e4:472a] type 00 class 0x0c0330
+[    0.260428] pci 0000:00:0b.0: reg 0x10: [mem 0x18023000-0x18023fff]
+[    0.260454] pci 0000:00:0b.0: reg 0x30: [mem 0x00000000-0x000007ff pref]
+[    0.260609] pci 0000:00:0c.0: [14e4:0503] type 00 class 0xffffff
+[    0.260633] pci 0000:00:0c.0: reg 0x10: [mem 0x18020000-0x18020fff]
+[    0.260659] pci 0000:00:0c.0: reg 0x30: [mem 0x00000000-0x000007ff pref]
+[    0.260819] pci 0000:00:0d.0: [14e4:0506] type 00 class 0xffffff
+[    0.260844] pci 0000:00:0d.0: reg 0x10: [mem 0x18210000-0x1821ffff]
+[    0.260870] pci 0000:00:0d.0: reg 0x30: [mem 0x00000000-0x000007ff pref]
+[    0.261012] pci 0000:00:0e.0: [14e4:0507] type 00 class 0xffffff
+[    0.261037] pci 0000:00:0e.0: reg 0x10: [mem 0x18010000-0x18010fff]
+[    0.261062] pci 0000:00:0e.0: reg 0x30: [mem 0x00000000-0x000007ff pref]
+[    0.261206] pci 0000:00:0f.0: [14e4:0508] type 00 class 0xffffff
+[    0.261229] pci 0000:00:0f.0: [Firmware Bug]: reg 0x10: invalid BAR (can't size)
+[    0.261255] pci 0000:00:0f.0: reg 0x30: [mem 0x00000000-0x000007ff pref]
+[    0.261414] pci 0000:00:10.0: [14e4:0509] type 00 class 0xffffff
+[    0.261440] pci 0000:00:10.0: reg 0x10: [mem 0x18028000-0x18028fff]
+[    0.261466] pci 0000:00:10.0: reg 0x30: [mem 0x00000000-0x000007ff pref]
+[    0.261611] pci 0000:00:11.0: [14e4:050a] type 00 class 0xffffff
+[    0.261634] pci 0000:00:11.0: reg 0x10: [mem 0x18029000-0x18029fff]
+[    0.261660] pci 0000:00:11.0: reg 0x30: [mem 0x00000000-0x000007ff pref]
+[    0.261815] PCI: Fixing up bus 0 domain 0
+[    0.619291] PCIE1 link=1
+[    0.619668] PCI host bridge to bus 0001:00
+[    0.619691] pci_bus 0001:00: root bus resource [mem 0x08000000-0x0fffffff]
+[    0.619704] pci_bus 0001:00: No busn resource found for root bus, will use [bus 00-ff]
+[    0.619741] pci 0001:00:00.0: [14e4:8011] type 01 class 0x060400
+[    0.619842] pci 0001:00:00.0: PME# supported from D0 D3hot D3cold
+[    0.620006] PCI: Fixing up bus 0 domain 1
+[    0.620023] PCI: bus0: Fast back to back transfers disabled
+[    0.620186] pci 0001:01:00.0: [14e4:a8db] type 00 class 0x028000
+[    0.620244] pci 0001:01:00.0: reg 0x10: [mem 0x00000000-0x00007fff 64bit]
+[    0.620351] pci 0001:01:00.0: supports D1 D2
+[    0.620493] PCI: Fixing up bus 1 domain 1
+[    0.620511] PCI: bus1: Fast back to back transfers disabled
+[    0.620526] pci_bus 0001:01: busn_res: [bus 01-ff] end is updated to 01
+[    0.620543] pci_bus 0001:00: busn_res: [bus 00-ff] end is updated to 01
+[    0.620624] pci 0001:00:00.0: BAR 8: assigned [mem 0x08000000-0x080fffff]
+[    0.620641] pci 0001:01:00.0: BAR 0: assigned [mem 0x08000000-0x08007fff 64bit]
+[    0.620663] pci 0001:00:00.0: PCI bridge to [bus 01]
+[    0.620676] pci 0001:00:00.0:   bridge window [mem 0x08000000-0x080fffff]
+[    0.970003] PCIE2 link=1
+[    0.970296] PCIE2 switching to GEN2
+[    1.319596] PCIE2 link=1
+[    1.319720] PCI host bridge to bus 0002:00
+[    1.319740] pci_bus 0002:00: root bus resource [mem 0x40000000-0x47ffffff]
+[    1.319752] pci_bus 0002:00: No busn resource found for root bus, will use [bus 00-ff]
+[    1.319787] pci 0002:00:00.0: [14e4:8011] type 01 class 0x060400
+[    1.319856] pci 0002:00:00.0: PME# supported from D0 D3hot D3cold
+[    1.320033] PCI: Fixing up bus 0 domain 2
+[    1.320048] PCI: bus0: Fast back to back transfers disabled
+[    1.320189] pci 0002:01:00.0: [14e4:4360] type 00 class 0x028000
+[    1.320242] pci 0002:01:00.0: reg 0x10: [mem 0x40000000-0x40007fff 64bit]
+[    1.320300] pci 0002:01:00.0: Max Payload Size set to 512 (was 128, max 512)
+[    1.320373] pci 0002:01:00.0: supports D1 D2
+[    1.320519] PCI: Fixing up bus 1 domain 2
+[    1.320536] PCI: bus1: Fast back to back transfers disabled
+[    1.320551] pci_bus 0002:01: busn_res: [bus 01-ff] end is updated to 01
+[    1.320567] pci_bus 0002:00: busn_res: [bus 00-ff] end is updated to 01
+[    1.320651] pci 0002:00:00.0: BAR 8: assigned [mem 0x40000000-0x400fffff]
+[    1.320667] pci 0002:01:00.0: BAR 0: assigned [mem 0x40000000-0x40007fff 64bit]
+[    1.320687] pci 0002:00:00.0: PCI bridge to [bus 01]
+[    1.320700] pci 0002:00:00.0:   bridge window [mem 0x40000000-0x400fffff]
+[    1.570309] PCIE3 link=0
+[    1.578150] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    1.583215] NET: Registered protocol family 38
+[    1.583433] io scheduler noop registered (default)
+[    1.583527] io scheduler cfq registered
+[    1.584363] serial8250_init
+[    1.584379] Serial: 8250/16550 driver, 3 ports, IRQ sharing disabled
+[    1.584887] console [ttyS0] disabled
+[    1.584928] serial8250.0: ttyS0 at MMIO 0x18000300 (irq = 117, base_baud = 6250000) is a 16550
+[    2.315303] console [ttyS0] enabled
+[    2.319071] serial8250.0: ttyS1 at MMIO 0x18000400 (irq = 117, base_baud = 6250000) is a 16550
+[    2.338885] brd: module loaded
+[    2.347771] loop: module loaded
+[    2.351929] bcmsflash: found no supported devices
+[    3.042710] Boot partition size = 524288(0x80000)
+[    3.049057] lookup_nflash_rootfs_offset: offset = 0x200000 size = 0x1e00000, 0x20000
+[    3.057865] found TRX Header on nflash!
+[    3.062801] nflash: squash filesystem with lzma found at block 31
+[    3.070535] Creating 4 MTD partitions on "nflash":
+[    3.075314] 0x000000000000-0x000000080000 : "boot"
+[    3.081052] 0x000000080000-0x000000200000 : "nvram"
+[    3.086741] 0x000000200000-0x000002000000 : "linux"
+[    3.092501] 0x0000003e0000-0x000002000000 : "rootfs"
+[    3.098519] PPP generic driver version 2.4.2
+[    3.102927] PPP BSD Compression module registered
+[    3.107620] PPP Deflate Compression module registered
+[    3.112695] PPP MPPE Compression module registered
+[    3.117474] NET: Registered protocol family 24
+[    3.121943] i2c /dev entries driver
+[    3.125577] GACT probability NOT on
+[    3.129095] Mirror/redirect action on
+[    3.132767] Simple TC action Loaded
+[    3.136908] netem: version 1.3
+[    3.140036] u32 classifier
+[    3.142733]     Performance counters on
+[    3.146543]     input device check on
+[    3.150193]     Actions configured
+[    3.153622] Netfilter messages via NETLINK v0.30.
+[    3.158368] nf_conntrack version 0.5.0.4 (3959 buckets, 15836 max)
+[    3.165136] nf_conntrack_rtsp v0.7 loading
+[    3.169293] nf_tables: (c) 2007-2009 Patrick McHardy <kaber@trash.net>
+[    3.175843] nf_tables_compat: (c) 2012 Pablo Neira Ayuso <pablo@netfilter.org>
+[    3.183518] xt_time: kernel timezone is -0000
+[    3.187882] ip_set: protocol 6
+[    3.191160] gre: GRE over IPv4 demultiplexor driver
+[    3.196399] nf_nat_rtsp v0.7 loading
+[    3.200023] ip_tables: (C) 2000-2006 Netfilter Core Team
+[    3.205631] NET: Registered protocol family 17
+[    3.210134] bridge: automatic filtering via arp/ip/ip6tables has been deprecated. Update your scripts to load br_netfilter if you need this.
+[    3.223239] Bridge firewalling registered
+[    3.227619] 8021q: 802.1Q VLAN Support v1.8
+[    3.231956] Registering SWP/SWPB emulation handler
+[    3.236761] max nvram space = 131072
+[    3.240344] read 65536 bytes to offset 0
+[    3.261786] registered taskstats version 1
+[    3.266911] Northstar brcmnand NAND Flash Controller driver, Version 0.1 (c) Broadcom Inc. 2012
+[    3.275657] nand: device found, Manufacturer ID: 0x01, Chip ID: 0xf1
+[    3.281990] nand: AMD/Spansion NAND 128MiB 3,3V 8-bit
+[    3.287016] nand: 128 MiB, SLC, erase size: 128 KiB, page size: 2048, OOB size: 64
+[    3.294570] Spare area=64 eccbytes 56, ecc bytes located at:
+[    3.300206]  2 3 4 5 6 7 8 9 10 11 12 13 14 15 18 19 20 21 22 23 24 25 26 27 28 29 30 31 34 35 36 37 38 39 40 41 42 43 44 45 46 47 50 51 52 53 54 55 56 57 58 59 60 61 62 63
+[    3.300206] Available 7 bytes at (off,len):
+[    3.318861] (1,1) (16,2) (32,2) (48,2) (0,0) (0,0) (0,0) (0,0) (0,0) (0,0) (0,0) (0,0) (0,0) (0,0) (0,0) (0,0) (0,0) (0,0) (0,0) (0,0) (0,0) (0,0) (0,0) (0,0) (0,0) (0,0) (0,0) (0,0) (0,0) (0,0) (0,0) (0,0) 
+[    3.337481] Scanning device for bad blocks
+[    4.029699] Options: NO_SUBPAGE_WRITE,
+[    4.033465] Creating 1 MTD partitions on "brcmnand":
+[    4.038425] 0x000002000000-0x000008000000 : "ddwrt"
+[    4.051696] VFS: Mounted root (squashfs filesystem) readonly on device 31:3.
+[    4.059147] Freeing unused kernel memory: 344K
+[    7.622418] robo attach
+[    7.624964] robo id 53011
+[    7.956166] b53_robo_cpu_port_upd, pdesc[5].cpu=1
+[    7.960861] bcm_robo_config_vlan_fun vid=1, vlan->members=0x2f, vlan->untag=0xf 
+[    7.968256] bcm_robo_config_vlan_fun ports=0 1 2 3 5t 
+[    7.973406] bcm_robo_config_vlan_fun vid=2, vlan->members=0x30, vlan->untag=0x30 
+[    7.980866] bcm_robo_config_vlan_fun ports=4 5 
+[    9.879154] wl: module license 'Proprietary' taints kernel.
+[    9.884719] Disabling lock debugging due to kernel taint
+[    9.928876] PCI: Enabling device 0001:01:00.0 (0140 -> 0142)
+[   10.214596] eth0: mixed HW and IP checksum settings.
+[   11.507443] b53_robo_cpu_port_upd, pdesc[5].cpu=1
+[   11.512180] bcm_robo_config_vlan_fun vid=1, vlan->members=0x3f, vlan->untag=0x1f 
+[   11.527059] bcm_robo_config_vlan_fun ports=0 1 2 3 4 5t 
+[   11.744291] device br0 entered promiscuous mode
+[   11.791154] device vlan1 entered promiscuous mode
+[   11.795855] device eth0 entered promiscuous mode
+[   11.839921] br0: port 1(vlan1) entered forwarding state
+[   11.845374] br0: port 1(vlan1) entered forwarding state
+[   11.850826] device br0 left promiscuous mode
+[   11.859754] device br0 entered promiscuous mode
+[   11.875369] device br0 left promiscuous mode
+[   14.360310] NET: Registered protocol family 10
+[   26.864784] br0: port 1(vlan1) entered forwarding state
+[  383.295647] random: nonblocking pool is initialized

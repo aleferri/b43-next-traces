@@ -1,0 +1,88 @@
++ date
+Thu Jan  1 01:26:12 CET 1970
++ readlink -f /sys/class/net/eth2/device
++ basename /sys/devices/pci0002:00/0002:00:00.0/0002:01:00.0
++ '[' 0002:01:00.0 '=' 0002:01:00.0 ]
++ '[' -r /dev/mem ]
++ awk 'NR==1{print $1}' /sys/bus/pci/devices/0002:01:00.0/resource
++ BAR=0x0000000040000000
++ echo 'BAR0 0x0000000040000000'
+BAR0 0x0000000040000000
++ export 'PCICFG=/sys/bus/pci/devices/0002:01:00.0/config' 'WIN=0x18001000'
++ wl -i eth2 ver
+7.14 RC164.18
+wl1: Dec 19 2026 08:27:15 version 7.14.164.18 (r692288)
++ nvram get wan_proto
+disabled
++ wl -i eth2 down
++ wl -i eth2 radio on
++ wl -i eth2 ap 1
++ wl -i eth2 chanspec 36/20
+Chanspec set to 0xd024
++ wl -i eth2 up
++ sleep 3
++ wl -i eth2 ssid cr42-test
+Setting SSID: "cr42-test"
++ ifconfig eth2 192.168.77.1 netmask 255.255.255.0 up
++ sleep 10
++ wl -i eth2 bss
+1
++ wl -i eth2 chanspec
+36 (0xd024)
++ wl -i eth2 radio
+0x0000
++ wl -i eth2 bss
++ W=0x920,0x40a,0x6a0,0x6a2,0x6a4,0x6a6,0x6a8,0x6aa,0x6ac,0xa40
++ wlstate
++ /tmp/mmiosample 0x0000000040000000 3 matrix
++ echo 'm0 rc 0'
+m0 rc 0
++ date '+%s'
++ echo 'mark w1 1586'
++ /tmp/mmiosample 0x0000000040000000 20 watch 0x920,0x40a,0x6a0,0x6a2,0x6a4,0x6a6,0x6a8,0x6aa,0x6ac,0xa40
++ echo 'w1 rc 0'
+w1 rc 0
++ date '+%s'
++ echo 'mark mw1 1606'
++ /tmp/mmiosample 0x0000000040000000 10 matrix
++ echo 'mw1 rc 0'
+mw1 rc 0
++ PING=2856
++ date '+%s'
++ echo 'mark w2 1606'
++ /tmp/mmiosample 0x0000000040000000 20 watch 0x920,0x40a,0x6a0,0x6a2,0x6a4,0x6a6,0x6a8,0x6aa,0x6ac,0xa40
++ echo 'w2 rc 0'
+w2 rc 0
++ date '+%s'
++ echo 'mark mw2 1626'
++ /tmp/mmiosample 0x0000000040000000 10 matrix
++ echo 'mw2 rc 0'
+mw2 rc 0
++ date '+%s'
++ echo 'mark r 1626'
++ /tmp/mmiosample 0x0000000040000000 10 rxhdr 0
++ echo 'r rc 0'
+r rc 0
++ /tmp/mmiosample 0x0000000040000000 3 matrix
++ echo 'm1 rc 0'
+m1 rc 0
++ wlstate
++ kill 2856
++ killall ping
++ wait 2856
++ date '+%s'
++ echo 'mark idle 1636'
++ sleep 3
++ /tmp/mmiosample 0x0000000040000000 3 matrix
++ echo 'm2 rc 0'
+m2 rc 0
++ wlstate
++ wl -i eth2 ssid 
+Setting SSID: ""
++ wl -i eth2 down
++ date '+%s'
++ echo 'mark done 1639'
++ date
+Thu Jan  1 01:27:19 CET 1970
++ echo MEASURE-DONE
+MEASURE-DONE

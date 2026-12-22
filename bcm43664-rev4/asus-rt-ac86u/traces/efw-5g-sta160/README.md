@@ -10,7 +10,7 @@ its own radar check. Device, board file, firmware and the values set to
 ## Image and run
 
 - Image: `patch_fw.py` (b43-next-trace-tools commit `dbbc642`, branch
-  `efw-heap-search`, not yet in the upstream repo) with the options of
+  `efw-heap-search`, in the fork nemethhh/b43-next-trace-tools, not yet upstream) with the options of
   `../efw-5g`. No time or DMA records. Module of commit `36d7d37`
   (ring magic `EFM3`), loaded with `ring=0x312c40 d11=0x18001000
   pci=0001:01:00.0`.

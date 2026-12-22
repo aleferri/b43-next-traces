@@ -13,7 +13,7 @@ own background scans, with and without traffic. Device: `../../README.md`.
   are here; the image is not.
 - Tracer: EFM3 version of b43-next-trace-tools (`patch_fw.py` of commit
   `dbbc642`, branch `efw-heap-search`; module of commit `36d7d37`; both
-  not yet in the upstream repo). Options: `--d11 0x18001000 --watch
+  in the fork nemethhh/b43-next-trace-tools, not yet upstream). Options: `--d11 0x18001000 --watch
   0x18400000:19 --watch 0x18100000:15 --skip-sel 0 --skip-sel 8 --records
   16384 --block 0x400000 --clock pmccntr --tick 100000 --txd --txd-max
   256 --txd-copy 164 --hot d11+0x12c:count:4096 --hot

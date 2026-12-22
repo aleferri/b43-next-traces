@@ -6,7 +6,7 @@ our own sent TCP and ping traffic to one station (an Intel laptop,
 `iwlwifi`). Device and firmware: `../../README.md`.
 
 The tracer is the EFM3 version of b43-next-trace-tools (commit
-`36d7d37`, branch `efw-tx-trace`, not yet in the upstream repo). Besides
+`36d7d37`, branch `efw-tx-trace`, in the fork nemethhh/b43-next-trace-tools, not yet upstream). Besides
 the accesses it writes time records, DMA descriptor records and copies
 of the start of each TX frame (`# time`, `# txd`, `# txcopy`,
 `# txbytes`, `# hot` lines).

@@ -10,7 +10,7 @@ Device and the values set to 0: `../../README.md`.
   01-9cc0c14d), cut from the `dhd.ko` of Merlin 386.14_2. Only its
   register accesses are here; the image is not.
 - Image: `patch_fw.py` (b43-next-trace-tools commit `dbbc642`, branch
-  `efw-heap-search`, not yet in the upstream repo) with `--watch
+  `efw-heap-search`, in the fork nemethhh/b43-next-trace-tools, not yet upstream) with `--watch
   0x18400000:19 --watch 0x18100000:15 --watch 0x18000600:9 --skip-sel 0
   --skip-sel 8 --records 16384 --block`. No time or DMA records. Module
   of commit `36d7d37` (ring magic `EFM3`), ring 0x310f80.

@@ -1,0 +1,78 @@
+01:23:50 G2 load
+23:23:50 head  pending  dropped  skipped  
+01:23:55 G2 bind
+23:23:55 head  pending  dropped  skipped  
+version: version 10.10.122.20 (r683106)
+[   55.496874] brcmfmac: brcmf_c_process_clm_blob: no clm_blob available (err=-2), device may have limited channels available
+netdev: wlan0
+errors: 0
+01:24:07 after bind
+23:24:07 head 1208 pending 0 dropped 0 skipped 13350 waits    0, the longest 0 polls
+01:24:12 G2 ap setup
+23:24:12 head 1208 pending 0 dropped 0 skipped 13350 waits    0, the longest 0 polls
+global country RO: DFS-ETSI phy#2 country 99: DFS-UNSET phy#1 country 99: DFS-UNSET 
+	channel 1 (2412 MHz), width: 20 MHz, center1: 2412 MHz
+	txpower 2.00 dBm
+macs: 2 lines
+watchdog in 900 s
+01:24:18 after setup
+23:24:18 head 88439 pending 0 dropped 0 skipped 26700 waits    1622, the longest 132461 polls
+01:24:26 state 1/20
+23:24:26 head 88439 pending 0 dropped 0 skipped 26700 waits    1622, the longest 132461 polls
+accepted: channel 1 width: 20 MHz center1: 2412 MHz txpower 2.00 dBm 
+errors: 0
+01:24:48 state 6/20
+23:24:48 head 300641 pending 0 dropped 0 skipped 53400 waits    5360, the longest 132461 polls
+accepted: channel 6 width: 20 MHz center1: 2437 MHz txpower 2.00 dBm 
+errors: 0
+01:25:11 state 11/20
+23:25:11 head 523556 pending 16 dropped 0 skipped 80100 waits    9116, the longest 1156076 polls
+accepted: channel 11 width: 20 MHz center1: 2462 MHz txpower 2.00 dBm 
+errors: 0
+01:25:35 state 12/20
+23:25:35 head 756511 pending 0 dropped 0 skipped 106800 waits    12802, the longest 1156076 polls
+accepted: channel 12 width: 20 MHz center1: 2467 MHz txpower 2.00 dBm 
+errors: 0
+01:25:58 state 13/20
+23:25:58 head 979662 pending 0 dropped 0 skipped 133500 waits    16498, the longest 1156076 polls
+accepted: channel 13 width: 20 MHz center1: 2472 MHz txpower 2.00 dBm 
+errors: 0
+01:26:21 state 8+/40
+23:26:21 head 1196567 pending 0 dropped 0 skipped 160200 waits    20206, the longest 1156076 polls
+accepted: channel 8 width: 40 MHz center1: 2457 MHz txpower 2.00 dBm 
+errors: 0
+01:26:45 state 12-/40
+23:26:45 head 1418551 pending 0 dropped 0 skipped 186900 waits    23951, the longest 1156076 polls
+accepted: channel 12 width: 40 MHz center1: 2457 MHz txpower 2.00 dBm 
+errors: 0
+01:27:08 state 9+/40
+23:27:08 head 1645219 pending 16 dropped 0 skipped 213600 waits    27690, the longest 1156076 polls
+accepted: channel 9 width: 40 MHz center1: 2462 MHz txpower 2.00 dBm 
+errors: 0
+01:27:31 state 13-/40
+23:27:31 head 1865961 pending 0 dropped 0 skipped 240300 waits    31397, the longest 1156076 polls
+accepted: channel 13 width: 40 MHz center1: 2462 MHz txpower 2.00 dBm 
+errors: 0
+01:27:55 state 6-/40
+23:27:55 head 2084165 pending 0 dropped 0 skipped 267000 waits    35106, the longest 1156076 polls
+accepted: channel 6 width: 40 MHz center1: 2427 MHz txpower 2.00 dBm 
+errors: 0
+01:28:18 state 11-/40
+23:28:18 head 2306709 pending 0 dropped 0 skipped 293700 waits    38890, the longest 1156076 polls
+accepted: channel 11 width: 40 MHz center1: 2452 MHz txpower 2.00 dBm 
+errors: 0
+01:28:41 G2 off
+23:28:41 head 2538438 pending 32 dropped 0 skipped 320400 waits    42633, the longest 1156076 polls
+off: hostapd 2
+01:28:51 G2 end
+23:28:51 head 2545680 pending 0 dropped 0 skipped 320400 waits    42633, the longest 1156076 polls
+device   0000:01:00.0
+ring     0x310f80
+head     2545680
+tail     2545680
+pending  0
+dropped  0
+skipped  320400
+waits    42633, the longest 1156076 polls
+efm3     clocks 00, CNTFRQ 0; DMA 0 descriptors, 0 lost
+monitor  on (DBGDSCRext 0x02008002)

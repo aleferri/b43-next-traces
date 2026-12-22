@@ -1,0 +1,282 @@
+09:28:06 cold boot 1 (G3)
+{"was_on":true}
+ 07:28:52 up 0 min,  load average: 0.53, 0.12, 0.04
+roamoff=1
+0000:01:00.0 driver=brcmfmac phy=phy0 if=wlan0
+0001:01:00.0 driver=brcmfmac phy=phy1 if=wlan1
+setup done
+09:29:07 G3 load RO
+07:29:07 head  pending  dropped  skipped  
+0:ccode=RO 0:regrev=0 
+/tmp/efw/fw
+
+loaded A ring 0x310f80 on 0000:01:00.0, md5 1407e899e43d; fw dir: brcmfmac4366c-pcie.asus,rt-ac86u.bin brcmfmac4366c-pcie.asus,rt-ac86u.txt 
+09:29:12 G3 bind
+07:29:12 head  pending  dropped  skipped  
+version: version 10.10.122.20 (r683106)
+[   50.458072] brcmfmac: brcmf_c_process_clm_blob: no clm_blob available (err=-2), device may have limited channels available
+netdev: wlan0
+errors: 0
+09:29:25 G3 ap setup
+07:29:25 head 1208 pending 0 dropped 0 skipped 13350 waits    0, the longest 0 polls
+macs: 2 lines
+global country RO: DFS-ETSI phy#2 country 99: DFS-UNSET phy#1 country 99: DFS-UNSET 
+	channel 1 (2412 MHz), width: 20 MHz, center1: 2412 MHz
+	txpower 2.00 dBm
+watchdog in 900 s
+09:29:47 state 1/20
+07:29:47 head 88397 pending 0 dropped 0 skipped 26700 waits    1631, the longest 679583 polls
+accepted: channel 1 width: 20 MHz center1: 2412 MHz txpower 2.00 dBm 
+errors: 0
+09:30:09 state 6/20
+07:30:09 head 301683 pending 0 dropped 0 skipped 53400 waits    5373, the longest 734823 polls
+accepted: channel 6 width: 20 MHz center1: 2437 MHz txpower 2.00 dBm 
+errors: 0
+09:30:33 state 11/20
+07:30:33 head 525548 pending 0 dropped 0 skipped 80100 waits    9102, the longest 734823 polls
+accepted: channel 11 width: 20 MHz center1: 2462 MHz txpower 2.00 dBm 
+errors: 0
+09:30:56 state 12/20
+07:30:56 head 759896 pending 25 dropped 0 skipped 106800 waits    12841, the longest 905730 polls
+accepted: channel 12 width: 20 MHz center1: 2467 MHz txpower 2.00 dBm 
+errors: 0
+09:31:19 state 13/20
+07:31:19 head 985927 pending 16 dropped 0 skipped 133500 waits    16515, the longest 905730 polls
+accepted: channel 13 width: 20 MHz center1: 2472 MHz txpower 2.00 dBm 
+errors: 0
+09:31:42 state 8+/40
+07:31:43 head 1203047 pending 0 dropped 0 skipped 160200 waits    20214, the longest 905730 polls
+accepted: channel 8 width: 40 MHz center1: 2457 MHz txpower 2.00 dBm 
+errors: 0
+09:32:06 state 12-/40
+07:32:06 head 1425959 pending 0 dropped 0 skipped 186900 waits    23914, the longest 1190860 polls
+accepted: channel 12 width: 40 MHz center1: 2457 MHz txpower 2.00 dBm 
+errors: 0
+09:32:29 state 9+/40
+07:32:29 head 1648962 pending 0 dropped 0 skipped 213600 waits    27593, the longest 1190860 polls
+accepted: channel 9 width: 40 MHz center1: 2462 MHz txpower 2.00 dBm 
+errors: 0
+09:32:52 state 13-/40
+07:32:53 head 1873450 pending 9 dropped 0 skipped 240300 waits    31315, the longest 1190860 polls
+accepted: channel 13 width: 40 MHz center1: 2462 MHz txpower 2.00 dBm 
+errors: 0
+09:33:16 state 6-/40
+07:33:16 head 2089450 pending 0 dropped 0 skipped 267000 waits    35006, the longest 1190860 polls
+accepted: channel 6 width: 40 MHz center1: 2427 MHz txpower 2.00 dBm 
+errors: 0
+09:33:39 state 11-/40
+07:33:39 head 2308775 pending 0 dropped 0 skipped 293700 waits    38764, the longest 1190860 polls
+accepted: channel 11 width: 40 MHz center1: 2452 MHz txpower 2.00 dBm 
+errors: 0
+09:34:30 state x-1/20
+07:34:30 head 2595092 pending 0 dropped 0 skipped 320400 waits    42438, the longest 1190860 polls
+accepted: channel 1 width: 20 MHz center1: 2412 MHz txpower 2.00 dBm 
+errors: 0
+09:34:52 state x-13/20-after-1
+07:34:52 head 2808194 pending 0 dropped 0 skipped 347100 waits    46132, the longest 1190860 polls
+accepted: channel 13 width: 20 MHz center1: 2472 MHz txpower 2.00 dBm 
+errors: 0
+09:35:16 power 13/20 800
+07:35:16 head 3024924 pending 0 dropped 0 skipped 373800 waits    49875, the longest 1190860 polls
+	channel 13 (2472 MHz), width: 20 MHz, center1: 2472 MHz
+	txpower 8.00 dBm
+09:35:28 power 13/20 1400
+07:35:28 head 3047854 pending 9 dropped 0 skipped 373800 waits    49875, the longest 1190860 polls
+	channel 13 (2472 MHz), width: 20 MHz, center1: 2472 MHz
+	txpower 14.00 dBm
+09:35:40 state x-13/20-up-at-14
+07:35:40 head 3066103 pending 0 dropped 0 skipped 373800 waits    49875, the longest 1190860 polls
+accepted: channel 13 width: 20 MHz center1: 2472 MHz txpower 14.00 dBm 
+errors: 0
+09:36:03 power 13/20 800
+07:36:03 head 3275802 pending 0 dropped 0 skipped 400500 waits    53598, the longest 1190860 polls
+	channel 13 (2472 MHz), width: 20 MHz, center1: 2472 MHz
+	txpower 8.00 dBm
+09:36:07 state x-13/20-up-at-8
+07:36:07 head 3283471 pending 16 dropped 0 skipped 400500 waits    53598, the longest 1190860 polls
+accepted: channel 13 width: 20 MHz center1: 2472 MHz txpower 8.00 dBm 
+errors: 0
+09:36:27 power 13/20 200
+07:36:27 head 3493798 pending 0 dropped 0 skipped 427200 waits    57293, the longest 1190860 polls
+	channel 13 (2472 MHz), width: 20 MHz, center1: 2472 MHz
+	txpower 2.00 dBm
+09:36:31 state x-13-/40-after-13
+07:36:31 head 3502857 pending 0 dropped 0 skipped 427200 waits    57293, the longest 1190860 polls
+accepted: channel 13 width: 40 MHz center1: 2462 MHz txpower 2.00 dBm 
+errors: 0
+09:36:54 state x-13/20-after-13-40
+07:36:54 head 3716930 pending 0 dropped 0 skipped 453900 waits    61044, the longest 1190860 polls
+accepted: channel 13 width: 20 MHz center1: 2472 MHz txpower 2.00 dBm 
+errors: 0
+09:37:23 G3 off
+07:37:23 head 3944298 pending 0 dropped 0 skipped 480600 waits    64766, the longest 1190860 polls
+off: hostapd 2
+09:37:32 G3 end
+07:37:33 head 3949838 pending 0 dropped 0 skipped 480600 waits    64766, the longest 1190860 polls
+device   0000:01:00.0
+ring     0x310f80
+head     3949838
+tail     3949838
+pending  0
+dropped  0
+skipped  480600
+waits    64766, the longest 1190860 polls
+efm3     clocks 00, CNTFRQ 0; DMA 0 descriptors, 0 lost
+monitor  on (DBGDSCRext 0x02008002)
+09:37:44 G3de load DE
+07:37:44 head 3949838 pending 0 dropped 0 skipped 480600 waits    64766, the longest 1190860 polls
+0:ccode=DE 0:regrev=0 
+/tmp/efw/fw
+
+loaded A ring 0x310f80 on 0000:01:00.0, md5 1407e899e43d; fw dir: brcmfmac4366c-pcie.asus,rt-ac86u.bin brcmfmac4366c-pcie.asus,rt-ac86u.txt 
+09:37:49 G3de bind
+07:37:50 head  pending  dropped  skipped  
+version: version 10.10.122.20 (r683106)
+[  567.499417] brcmfmac: brcmf_c_process_clm_blob: no clm_blob available (err=-2), device may have limited channels available
+netdev: wlan0
+errors: 0
+09:38:02 G3de ap setup
+07:38:02 head 1208 pending 0 dropped 0 skipped 13350 waits    0, the longest 0 polls
+macs: 2 lines
+global country RO: DFS-ETSI phy#3 country 99: DFS-UNSET phy#1 country 99: DFS-UNSET 
+	channel 1 (2412 MHz), width: 20 MHz, center1: 2412 MHz
+	txpower 2.00 dBm
+watchdog in 900 s
+09:38:15 state de-11/20
+07:38:15 head 88373 pending 0 dropped 0 skipped 26700 waits    1622, the longest 137682 polls
+accepted: channel 11 width: 20 MHz center1: 2462 MHz txpower 2.00 dBm 
+errors: 0
+09:38:37 state de-12/20
+07:38:38 head 316882 pending 16 dropped 0 skipped 53400 waits    5361, the longest 137682 polls
+accepted: channel 12 width: 20 MHz center1: 2467 MHz txpower 2.00 dBm 
+errors: 0
+09:39:01 state de-13/20
+07:39:01 head 542574 pending 0 dropped 0 skipped 80100 waits    9076, the longest 138771 polls
+accepted: channel 13 width: 20 MHz center1: 2472 MHz txpower 2.00 dBm 
+errors: 0
+09:39:24 state de-13-/40
+07:39:24 head 759362 pending 16 dropped 0 skipped 106800 waits    12773, the longest 1104697 polls
+accepted: channel 13 width: 40 MHz center1: 2462 MHz txpower 2.00 dBm 
+errors: 0
+09:39:47 state de-13/20-again
+07:39:48 head 975911 pending 0 dropped 0 skipped 133500 waits    16465, the longest 1104697 polls
+accepted: channel 13 width: 20 MHz center1: 2472 MHz txpower 2.00 dBm 
+errors: 0
+09:40:15 G3de off
+07:40:15 head 1198346 pending 0 dropped 0 skipped 160200 waits    20171, the longest 1112355 polls
+off: hostapd 2
+09:40:24 G3de end
+07:40:25 head 1205141 pending 0 dropped 0 skipped 160200 waits    20171, the longest 1112355 polls
+device   0000:01:00.0
+ring     0x310f80
+head     1205141
+tail     1205141
+pending  0
+dropped  0
+skipped  160200
+waits    20171, the longest 1112355 polls
+efm3     clocks 00, CNTFRQ 0; DMA 0 descriptors, 0 lost
+monitor  on (DBGDSCRext 0x02008006)
+09:40:28 G3jp load JP
+07:40:28 head 1205141 pending 0 dropped 0 skipped 160200 waits    20171, the longest 1112355 polls
+0:ccode=JP 0:regrev=0 
+/tmp/efw/fw
+
+loaded A ring 0x310f80 on 0000:01:00.0, md5 1407e899e43d; fw dir: brcmfmac4366c-pcie.asus,rt-ac86u.bin brcmfmac4366c-pcie.asus,rt-ac86u.txt 
+09:40:33 G3jp bind
+07:40:34 head  pending  dropped  skipped  
+version: version 10.10.122.20 (r683106)
+[  731.590876] brcmfmac: brcmf_c_process_clm_blob: no clm_blob available (err=-2), device may have limited channels available
+netdev: wlan0
+errors: 0
+09:40:46 G3jp ap setup
+07:40:46 head 1208 pending 0 dropped 0 skipped 13350 waits    0, the longest 0 polls
+macs: 2 lines
+global country RO: DFS-ETSI phy#4 country 99: DFS-UNSET phy#1 country 99: DFS-UNSET 
+	channel 1 (2412 MHz), width: 20 MHz, center1: 2412 MHz
+	txpower 2.00 dBm
+watchdog in 900 s
+09:40:57 state jp-11/20
+07:40:57 head 88262 pending 0 dropped 0 skipped 26700 waits    1613, the longest 46104 polls
+accepted: channel 11 width: 20 MHz center1: 2462 MHz txpower 2.00 dBm 
+errors: 0
+09:41:19 state jp-12/20
+07:41:19 head 316909 pending 0 dropped 0 skipped 53400 waits    5337, the longest 700402 polls
+accepted: channel 12 width: 20 MHz center1: 2467 MHz txpower 2.00 dBm 
+errors: 0
+09:41:42 state jp-13/20
+07:41:43 head 541506 pending 0 dropped 0 skipped 80100 waits    9026, the longest 700402 polls
+accepted: channel 13 width: 20 MHz center1: 2472 MHz txpower 2.00 dBm 
+errors: 0
+09:42:06 state jp-13-/40
+07:42:06 head 759057 pending 16 dropped 0 skipped 106800 waits    12743, the longest 846929 polls
+accepted: channel 13 width: 40 MHz center1: 2462 MHz txpower 2.00 dBm 
+errors: 0
+09:42:29 state jp-13/20-again
+07:42:29 head 975173 pending 0 dropped 0 skipped 133500 waits    16432, the longest 846929 polls
+accepted: channel 13 width: 20 MHz center1: 2472 MHz txpower 2.00 dBm 
+errors: 0
+09:43:04 G3jp off
+07:43:04 head 1211281 pending 0 dropped 0 skipped 160200 waits    20134, the longest 846929 polls
+off: hostapd 2
+09:43:13 G3jp end
+07:43:13 head 1216836 pending 0 dropped 0 skipped 160200 waits    20134, the longest 846929 polls
+device   0000:01:00.0
+ring     0x310f80
+head     1216836
+tail     1216836
+pending  0
+dropped  0
+skipped  160200
+waits    20134, the longest 846929 polls
+efm3     clocks 00, CNTFRQ 0; DMA 0 descriptors, 0 lost
+monitor  on (DBGDSCRext 0x02008006)
+09:43:17 G3us load US
+07:43:17 head 1216836 pending 0 dropped 0 skipped 160200 waits    20134, the longest 846929 polls
+0:ccode=US 0:regrev=0 
+/tmp/efw/fw
+
+loaded A ring 0x310f80 on 0000:01:00.0, md5 1407e899e43d; fw dir: brcmfmac4366c-pcie.asus,rt-ac86u.bin brcmfmac4366c-pcie.asus,rt-ac86u.txt 
+09:43:22 G3us bind
+07:43:22 head  pending  dropped  skipped  
+version: version 10.10.122.20 (r683106)
+[  900.451195] brcmfmac: brcmf_c_process_clm_blob: no clm_blob available (err=-2), device may have limited channels available
+netdev: wlan0
+errors: 0
+09:43:35 G3us ap setup
+07:43:35 head 1208 pending 0 dropped 0 skipped 13350 waits    0, the longest 0 polls
+macs: 2 lines
+global country RO: DFS-ETSI phy#5 country 99: DFS-UNSET phy#1 country 99: DFS-UNSET 
+	channel 1 (2412 MHz), width: 20 MHz, center1: 2412 MHz
+	txpower 2.00 dBm
+watchdog in 900 s
+09:43:41 state us-11/20
+07:43:41 head 88448 pending 0 dropped 0 skipped 26700 waits    1627, the longest 681203 polls
+accepted: channel 11 width: 20 MHz center1: 2462 MHz txpower 2.00 dBm 
+errors: 0
+09:44:03 state us-13/20
+07:44:03 head 316150 pending 0 dropped 0 skipped 53400 waits    5330, the longest 681203 polls
+refused: Set Channel failed: chspec=4109, -52 1797925445.358490: Failed to set beacon parameters
+errors: 1
+[  942.312301] ieee80211 phy5: brcmf_cfg80211_start_ap: Set Channel failed: chspec=4109, -52
+09:44:16 state us-1/20
+07:44:17 head 379638 pending 0 dropped 0 skipped 66750 waits    6221, the longest 681203 polls
+accepted: channel 1 width: 20 MHz center1: 2412 MHz txpower 2.00 dBm 
+errors: 0
+09:44:43 G3us off
+07:44:43 head 520625 pending 0 dropped 0 skipped 80100 waits    8387, the longest 681203 polls
+off: hostapd 2
+09:44:52 G3us end
+07:44:52 head 520625 pending 0 dropped 0 skipped 80100 waits    8387, the longest 681203 polls
+device   0000:01:00.0
+ring     0x310f80
+head     520625
+tail     520625
+pending  0
+dropped  0
+skipped  80100
+waits    8387, the longest 681203 polls
+efm3     clocks 00, CNTFRQ 0; DMA 0 descriptors, 0 lost
+monitor  on (DBGDSCRext 0x02008006)
+09:45:05 cold boot 2 (restore)
+07:45:05 head 520625 pending 0 dropped 0 skipped 80100 waits    8387, the longest 681203 polls

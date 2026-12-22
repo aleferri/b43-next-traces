@@ -22,6 +22,8 @@ The 2.4 GHz trace is here. The 5 GHz trace is in
 - Firmware: linux-firmware `brcmfmac4366c-pcie.bin` 10.28.2 (r769115),
   md5 `e3bb4457082aa54769253e9168db2269`, the image of the AP-344 traces.
   The port normally runs 10.10.131.116; that image was not traced.
+  The `*-asus-fw` folders have the router's own Asus firmware 10.10.122.20
+  (FWID 01-9cc0c14d) instead; their READMEs give the details.
 - The board NVRAM is the one the port writes at boot from the router's
   own calibration data. A copy, with the MAC addresses set to 0, is in
   `nvram/`.
@@ -37,11 +39,16 @@ The 2.4 GHz trace is here. The 5 GHz trace is in
 | `../../bcm43664-rev4/asus-rt-ac86u/traces/efw-nvram-5g` | `0001:01:00.0` | 5 GHz | 29 runs, one NVRAM variant each: 36 at 20, 40 and 80 MHz, or passive scans |
 | `traces/efw-rc-override-2g` | `0000:01:00.0` | 2.4 GHz | 24 runs, RC calibration read changed by K |
 | `../../bcm43664-rev4/asus-rt-ac86u/traces/efw-rc-override-5g` | `0001:01:00.0` | 5 GHz | 28 runs, RC calibration read changed by K |
+| `../../bcm43664-rev4/asus-rt-ac86u/traces/efw-5g-sta160` | `0001:01:00.0` | 5 GHz | a station: 5 joins to a 160 MHz AP on 36 and 100, 3 boots |
+| `traces/efw-2g-asus-fw` | `0000:01:00.0` | 2.4 GHz | Asus firmware 10.10.122.20: 1, 6, 11, 12, 13 at 20 MHz; 8+, 9+, 12-, 13-, 6-, 11- at 40 MHz; a second boot; board-file country codes RO, DE, JP, US |
+| `../../bcm43664-rev4/asus-rt-ac86u/traces/efw-5g-asus-fw` | `0001:01:00.0` | 5 GHz | Asus firmware 10.10.122.20: 36-48 and 149-161 at 20, 40 and 80 MHz |
 
 All are in the format of `../../bcm43664-rev4/askey-rtv1907/traces/efw-full`:
 the lines of `efw-monitor-dbg` (b43-next-trace-tools `f3ed9ba`, ring magic
 `EFM2`) as the host module serves them, with gap records.
 The override traces also have `# override` lines.
+The traces from 2026-12-21 on (`efw-5g-sta160`, `efw-*-asus-fw`) were read with a newer
+module (ring magic `EFM3`); their READMEs name the tracer commit.
 
 The experiment folders (`efw-nvram-*`, `efw-rc-override-*`) have one file
 per firmware boot, with its step log, and are made for b43-next work: which

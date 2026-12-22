@@ -1,0 +1,166 @@
+# Steps of trace I (I1, I2: ch 36; I3: ch 100). PC time EET, router lines UTC; head = tracer ring head (= seq). The first join 1 try failed before any TX (this wpa_supplicant has no -f; its usage text is cut here).
+00:33:03 cold boot 1
+00:34:10 bind b1
+22:34:10 head  pending  dropped  skipped 
+00:34:22 after bind
+22:34:22 head 1029 pending 0 dropped 0 skipped 13530
+00:34:39 sta setup
+22:34:39 head 1029 pending 0 dropped 0 skipped 13530
+00:34:49 after sta
+22:34:49 head 100087 pending 0 dropped 0 skipped 27060
+00:35:20 join 1 start
+22:35:20 head 100087 pending 0 dropped 0 skipped 27060
+(wpa_supplicant usage text cut)
+This can be used to check whether a configuration file has valid contents.
+22:36:01 join 1 after 40 s: 
+channel 36 (5180 MHz), width: 20 MHz, center1: 5180 MHz
+txpower 2.00 dBm
+errors: 0
+00:36:01 join 1 connected; ping
+22:36:01 head 100087 pending 0 dropped 0 skipped 27060
+00:36:02 idle 15 s
+22:36:02 head 100087 pending 0 dropped 0 skipped 27060
+
+00:36:17 leave
+22:36:17 head 100087 pending 0 dropped 0 skipped 27060
+22:36:19 left: Not connected wpa left: 0
+00:36:19 after leave
+22:36:19 head 100087 pending 0 dropped 0 skipped 27060
+00:36:33 join 1 start (retry)
+22:36:34 head 100087 pending 0 dropped 0 skipped 27060
+22:36:37 join 1 after 3 s:  1 CTRL-EVENT-CONNECTED 1 CTRL-EVENT-SUBNET-STATUS-UPDATE 1 WPA: Key negotiation completed 
+channel 36 (5180 MHz), width: 160 MHz, center1: 5250 MHz
+txpower 2.00 dBm
+freq: 5180.0
+signal: -70 dBm
+rx bitrate: 6.0 MBit/s
+tx bitrate: 1404.0 MBit/s VHT-MCS 8 160MHz VHT-NSS 2
+errors: 0
+00:36:37 join 1 connected; ping
+22:36:37 head 312417 pending 0 dropped 0 skipped 54120
+00:36:37 idle 15 s
+22:36:37 head 312484 pending 27 dropped 0 skipped 54120
+rx packets:	4;tx packets:	9;tx failed:	1;signal:  	-70 [-53, -49, -90, -90] dBm;tx bitrate:	1170.0 MBit/s VHT-MCS 7 160MHz VHT-NSS 2;rx bitrate:	6.0 MBit/s;connected time:	17 seconds;
+00:36:52 leave
+22:36:52 head 1166564 pending 0 dropped 0 skipped 54120
+22:36:54 left: Not connected wpa left: 0
+00:36:54 after leave
+22:36:55 head 1170300 pending 0 dropped 0 skipped 54120
+00:37:47 join 2 start
+22:37:47 head 1170300 pending 0 dropped 0 skipped 54120
+22:37:51 join 2 after 4 s:  1 CTRL-EVENT-ASSOC-REJECT 1 CTRL-EVENT-CONNECTED 1 CTRL-EVENT-SUBNET-STATUS-UPDATE 1 WPA: Key negotiation completed 
+channel 36 (5180 MHz), width: 160 MHz, center1: 5250 MHz
+txpower 2.00 dBm
+freq: 5180.0
+signal: -71 dBm
+rx bitrate: 6.0 MBit/s
+tx bitrate: 1404.0 MBit/s VHT-MCS 8 160MHz VHT-NSS 2
+errors: 0
+00:37:51 join 2 connected; ping
+22:37:51 head 1397512 pending 28 dropped 0 skipped 81180
+5 packets transmitted, 0 packets received, 100% packet loss
+00:38:08 idle 15 s
+22:38:08 head 2463397 pending 16384 dropped 0 skipped 81180
+rx packets:	12;tx packets:	11;tx failed:	56;signal:  	-70 [-53, -49, -90, -90] dBm;tx bitrate:	702.0 MBit/s VHT-MCS 4 160MHz VHT-NSS 2;rx bitrate:	6.0 MBit/s;connected time:	34 seconds;
+00:38:24 leave
+22:38:24 head 3958724 pending 16384 dropped 0 skipped 81180
+22:38:26 left: Not connected wpa left: 0
+00:38:26 after leave
+22:38:26 head 4043179 pending 0 dropped 0 skipped 81180
+22:38:45 head 4043179 pending 0 dropped 0 skipped 81180
+00:38:49 boot 1 trace end
+00:39:00 cold boot 2
+00:40:02 bind b2
+22:40:02 head  pending  dropped  skipped 
+00:40:14 sta setup
+22:40:14 head 1030 pending 0 dropped 0 skipped 13530
+00:40:24 after sta
+22:40:24 head 100090 pending 0 dropped 0 skipped 27060
+00:40:28 join 3 start
+22:40:28 head 100090 pending 0 dropped 0 skipped 27060
+22:40:31 join 3 after 3 s:  1 CTRL-EVENT-CONNECTED 1 CTRL-EVENT-SUBNET-STATUS-UPDATE 1 WPA: Key negotiation completed 
+channel 36 (5180 MHz), width: 160 MHz, center1: 5250 MHz
+txpower 2.00 dBm
+freq: 5180.0
+signal: -70 dBm
+rx bitrate: 6.0 MBit/s
+tx bitrate: 1560.0 MBit/s VHT-MCS 9 160MHz VHT-NSS 2
+errors: 0
+00:40:31 join 3 connected; ping
+22:40:32 head 310158 pending 34 dropped 0 skipped 54120
+5 packets transmitted, 0 packets received, 100% packet loss
+00:40:49 idle 15 s
+22:40:49 head 942693 pending 16384 dropped 0 skipped 54120
+rx packets:	12;tx packets:	16;tx failed:	3;signal:  	-71 [-53, -49, -91, -91] dBm;tx bitrate:	702.0 MBit/s VHT-MCS 4 160MHz VHT-NSS 2;rx bitrate:	6.0 MBit/s;connected time:	33 seconds;
+00:41:04 leave
+22:41:04 head 2074577 pending 9 dropped 0 skipped 54120
+22:41:06 left: Not connected wpa left: 0
+00:41:06 after leave
+22:41:06 head 2078787 pending 0 dropped 0 skipped 54120
+22:41:30 head 2078787 pending 0 dropped 0 skipped 54120
+00:41:34 boot 2 trace end, wt1 down
+01:04:31 part 2: cold boot 3 (roamoff=1)
+01:05:52 bind b3
+23:05:52 head  pending  dropped  skipped 
+01:06:04 sta setup
+23:06:04 head 1013 pending 0 dropped 0 skipped 13530
+01:06:13 after sta
+23:06:14 head 99935 pending 0 dropped 0 skipped 27060
+01:06:30 join 4 start (ch 100)
+23:06:31 head 99935 pending 0 dropped 0 skipped 27060
+23:06:37 join 4 after 6 s:  1 CTRL-EVENT-ASSOC-REJECT 1 CTRL-EVENT-CONNECTED 1 CTRL-EVENT-SUBNET-STATUS-UPDATE 1 WPA: Key negotiation completed 
+channel 100 (5500 MHz), width: 80 MHz, center1: 5530 MHz
+txpower 2.00 dBm
+freq: 5500.0
+signal: -59 dBm
+rx bitrate: 6.0 MBit/s
+tx bitrate: 780.0 MBit/s VHT-MCS 9 80MHz VHT-NSS 2
+errors: 0
+01:06:37 join 4 connected, watcher armed; ping
+23:06:37 head 667236 pending 0 dropped 0 skipped 54120
+5 packets transmitted, 0 packets received, 100% packet loss
+01:06:54 idle 15 s
+23:06:54 head 703151 pending 0 dropped 0 skipped 54120
+rx packets:	14;tx packets:	16;tx failed:	0;signal:  	-59 [-64, -51, -66, -55] dBm;tx bitrate:	351.0 MBit/s VHT-MCS 4 80MHz VHT-NSS 2;rx bitrate:	6.0 MBit/s;connected time:	34 seconds;
+01:07:09 leave
+23:07:09 head 734146 pending 0 dropped 0 skipped 54120
+23:07:12 left: Not connected wpa left: 0
+01:07:12 after leave
+23:07:12 head 738738 pending 0 dropped 0 skipped 54120
+01:07:37 join 5 start (ch 100)
+23:07:37 head 738738 pending 0 dropped 0 skipped 54120
+23:07:43 join 5 after 6 s:  1 CTRL-EVENT-ASSOC-REJECT 1 CTRL-EVENT-CONNECTED 1 CTRL-EVENT-SUBNET-STATUS-UPDATE 1 WPA: Key negotiation completed 
+channel 100 (5500 MHz), width: 80 MHz, center1: 5530 MHz
+txpower 2.00 dBm
+freq: 5500.0
+signal: -59 dBm
+rx bitrate: 6.0 MBit/s
+tx bitrate: 702.0 MBit/s VHT-MCS 8 80MHz VHT-NSS 2
+errors: 0
+01:07:43 join 5 connected, watcher armed; ping
+23:07:43 head 1304439 pending 1 dropped 0 skipped 81180
+	freq: 5500.0
+		 * primary channel: 100
+		 * secondary channel offset: above
+	VHT operation:
+		 * channel width: 1 (80 MHz)
+		 * center freq segment 1: 106
+		 * center freq segment 2: 114
+	freq: 5500.0
+		 * primary channel: 100
+		 * secondary channel offset: above
+	VHT operation:
+		 * channel width: 1 (80 MHz)
+5 packets transmitted, 0 packets received, 100% packet loss
+01:08:00 idle 15 s
+23:08:00 head 1339677 pending 0 dropped 0 skipped 81180
+rx packets:	31;tx packets:	11;tx failed:	0;signal:  	-59 [-65, -51, -66, -55] dBm;tx bitrate:	526.6 MBit/s VHT-MCS 6 80MHz VHT-NSS 2;rx bitrate:	6.0 MBit/s;connected time:	33 seconds;
+01:08:16 leave
+23:08:16 head 1373660 pending 0 dropped 0 skipped 81180
+23:08:18 left: Not connected wpa left: 0
+01:08:18 after leave
+23:08:18 head 1378137 pending 0 dropped 0 skipped 81180
+23:08:41 head 1378137 pending 0 dropped 0 skipped 81180
+gw6
+01:08:45 boot 3 trace end, wt1 down; joins finished
+01:10:43 restore: cold boot 4 (b43next on)

@@ -37,11 +37,14 @@ The 2.4 GHz trace is here. The 5 GHz trace is in
 | `../../bcm43664-rev4/asus-rt-ac86u/traces/efw-nvram-5g` | `0001:01:00.0` | 5 GHz | 29 runs, one NVRAM variant each: 36 at 20, 40 and 80 MHz, or passive scans |
 | `traces/efw-rc-override-2g` | `0000:01:00.0` | 2.4 GHz | 24 runs, RC calibration read changed by K |
 | `../../bcm43664-rev4/asus-rt-ac86u/traces/efw-rc-override-5g` | `0001:01:00.0` | 5 GHz | 28 runs, RC calibration read changed by K |
+| `../../bcm43664-rev4/asus-rt-ac86u/traces/efw-5g-sta160` | `0001:01:00.0` | 5 GHz | a station: 5 joins to a 160 MHz AP on 36 and 100, 3 boots |
 
 All are in the format of `../../bcm43664-rev4/askey-rtv1907/traces/efw-full`:
 the lines of `efw-monitor-dbg` (b43-next-trace-tools `f3ed9ba`, ring magic
 `EFM2`) as the host module serves them, with gap records.
 The override traces also have `# override` lines.
+The traces from 2026-12-21 on (`efw-5g-sta160`) were read with a newer
+module (ring magic `EFM3`); their READMEs name the tracer commit.
 
 The experiment folders (`efw-nvram-*`, `efw-rc-override-*`) have one file
 per firmware boot, with its step log, and are made for b43-next work: which

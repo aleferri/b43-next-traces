@@ -23,6 +23,7 @@ The BCM43465 is a 4366c0 die, like the BCM43664 of `../../bcm43664-rev4`.
 | `traces/efw-5g` | 0 | 5 GHz | 36, 40, 44, 48 at 20 MHz; 36+, 44+ at 40 MHz; 36 at 80 MHz; one idle of 130 s |
 | `traces/efw-2g-chans` | 1 | 2.4 GHz | 2 to 10 at 20 MHz; 3+ to 7+, 5-, 10-, 11-, 6- at 40 MHz; TX power steps up to 17 dBm |
 | `traces/efw-2g-scan` | 1 | 2.4 GHz | a station: three passive scans of 1 to 11, one of 6 |
+| `traces/efw-5g-power` | 0 | 5 GHz | 48/20, 48-/40, 36/80; TX power steps up to 17 dBm |
 
 All are in the format of `../../bcm43664-rev4/askey-rtv1907/traces/efw-full`:
 the lines of `efw-monitor-dbg` (b43-next-trace-tools `f3ed9ba`, ring magic

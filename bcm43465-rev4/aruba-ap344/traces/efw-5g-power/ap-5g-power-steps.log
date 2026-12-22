@@ -1,0 +1,136 @@
+watchdog in 1800 s
+== rebind (firmware boot)
+19:53:22 head 1013 pending 0 dropped 0 skipped 13530 waits    0, the longest 0 polls
+== country RO (no TX)
+19:53:36 head 1013 pending 0 dropped 0 skipped 13530 waits    0, the longest 0 polls
+country RO: DFS-ETSI
+* 5180.0 MHz [36] (20.0 dBm)
+* 5240.0 MHz [48] (20.0 dBm)
+* 5745.0 MHz [149] (13.0 dBm)
+* 5765.0 MHz [153] (13.0 dBm)
+* 5785.0 MHz [157] (13.0 dBm)
+* 5805.0 MHz [161] (13.0 dBm)
+== netdev as wl0-ap0
+19:53:42 head 1013 pending 0 dropped 0 skipped 13530 waits    0, the longest 0 polls
+Interface wl0-ap0
+	type managed
+== txpower 200 mBm
+19:53:48 head 99739 pending 0 dropped 0 skipped 27060 waits    1867, the longest 2058324 polls
+	channel 36 (5180 MHz), width: 20 MHz, center1: 5180 MHz
+	txpower 2.00 dBm
+== hostapd ch 48 [SHORT-GI-20] vht20 
+19:54:03 head 99739 pending 0 dropped 0 skipped 27060 waits    1867, the longest 2058324 polls
+1797882845.314086: wl0-ap0: interface state COUNTRY_UPDATE->ENABLED
+1797882845.314121: wl0-ap0: AP-ENABLED 
+	channel 48 (5240 MHz), width: 20 MHz, center1: 5240 MHz
+	txpower 2.00 dBm
+== txpower 500 mBm
+19:54:27 head 339473 pending 0 dropped 3 skipped 54120 waits    5850, the longest 4194304 polls
+	channel 48 (5240 MHz), width: 20 MHz, center1: 5240 MHz
+	txpower 5.00 dBm
+== txpower 800 mBm
+19:54:38 head 366814 pending 16 dropped 3 skipped 54120 waits    5850, the longest 4194304 polls
+	channel 48 (5240 MHz), width: 20 MHz, center1: 5240 MHz
+	txpower 8.00 dBm
+== txpower 1100 mBm
+19:54:48 head 395537 pending 0 dropped 3 skipped 54120 waits    5850, the longest 4194304 polls
+	channel 48 (5240 MHz), width: 20 MHz, center1: 5240 MHz
+	txpower 11.00 dBm
+== txpower 1400 mBm
+19:54:59 head 421946 pending 0 dropped 3 skipped 54120 waits    5850, the longest 4194304 polls
+	channel 48 (5240 MHz), width: 20 MHz, center1: 5240 MHz
+	txpower 13.00 dBm
+== txpower 1700 mBm
+19:55:09 head 450189 pending 16 dropped 3 skipped 54120 waits    5850, the longest 4194304 polls
+	channel 48 (5240 MHz), width: 20 MHz, center1: 5240 MHz
+	txpower 13.00 dBm
+== hostapd ch 48 [SHORT-GI-20] vht20 
+19:55:20 head 477188 pending 0 dropped 3 skipped 54120 waits    5850, the longest 4194304 polls
+1797882922.558343: wl0-ap0: interface state COUNTRY_UPDATE->ENABLED
+1797882922.558376: wl0-ap0: AP-ENABLED 
+	channel 48 (5240 MHz), width: 20 MHz, center1: 5240 MHz
+	txpower 13.00 dBm
+== txpower 200 mBm
+19:55:45 head 726007 pending 0 dropped 3 skipped 81180 waits    9817, the longest 4194304 polls
+	channel 48 (5240 MHz), width: 20 MHz, center1: 5240 MHz
+	txpower 2.00 dBm
+== hostapd ch 48 [HT40-][SHORT-GI-20][SHORT-GI-40] vht40 
+19:55:55 head 754793 pending 25 dropped 3 skipped 81180 waits    9817, the longest 4194304 polls
+1797882958.331078: wl0-ap0: interface state COUNTRY_UPDATE->ENABLED
+1797882958.331111: wl0-ap0: AP-ENABLED 
+	channel 48 (5240 MHz), width: 40 MHz, center1: 5230 MHz
+	txpower 2.00 dBm
+== txpower 800 mBm
+19:56:21 head 1018298 pending 1784 dropped 3 skipped 108240 waits    13760, the longest 4194304 polls
+	channel 48 (5240 MHz), width: 40 MHz, center1: 5230 MHz
+	txpower 8.00 dBm
+== txpower 1100 mBm
+19:56:31 head 1050399 pending 9 dropped 3 skipped 108240 waits    13760, the longest 4194304 polls
+	channel 48 (5240 MHz), width: 40 MHz, center1: 5230 MHz
+	txpower 11.00 dBm
+== txpower 1400 mBm
+19:56:42 head 1083180 pending 0 dropped 3 skipped 108240 waits    13760, the longest 4194304 polls
+	channel 48 (5240 MHz), width: 40 MHz, center1: 5230 MHz
+	txpower 13.00 dBm
+== txpower 1700 mBm
+19:56:53 head 1119751 pending 0 dropped 3 skipped 108240 waits    13760, the longest 4194304 polls
+	channel 48 (5240 MHz), width: 40 MHz, center1: 5230 MHz
+	txpower 13.00 dBm
+== hostapd ch 48 [HT40-][SHORT-GI-20][SHORT-GI-40] vht40 
+19:57:03 head 1152241 pending 48 dropped 3 skipped 108240 waits    13760, the longest 4194304 polls
+1797883026.448657: wl0-ap0: interface state COUNTRY_UPDATE->ENABLED
+1797883026.448691: wl0-ap0: AP-ENABLED 
+	channel 48 (5240 MHz), width: 40 MHz, center1: 5230 MHz
+	txpower 13.00 dBm
+== txpower 200 mBm
+19:57:29 head 1420641 pending 0 dropped 3 skipped 135300 waits    17755, the longest 4194304 polls
+	channel 48 (5240 MHz), width: 40 MHz, center1: 5230 MHz
+	txpower 2.00 dBm
+== hostapd ch 36 [HT40+][SHORT-GI-20][SHORT-GI-40] vht80 42
+19:57:39 head 1457000 pending 0 dropped 3 skipped 135300 waits    17755, the longest 4194304 polls
+1797883062.863888: wl0-ap0: interface state COUNTRY_UPDATE->ENABLED
+1797883062.863921: wl0-ap0: AP-ENABLED 
+	channel 36 (5180 MHz), width: 80 MHz, center1: 5210 MHz
+	txpower 2.00 dBm
+== txpower 800 mBm
+19:58:05 head 1779661 pending 96 dropped 3 skipped 162360 waits    22544, the longest 4194304 polls
+	channel 36 (5180 MHz), width: 80 MHz, center1: 5210 MHz
+	txpower 8.00 dBm
+== txpower 1100 mBm
+19:58:15 head 1824822 pending 32 dropped 3 skipped 162360 waits    22544, the longest 4194304 polls
+	channel 36 (5180 MHz), width: 80 MHz, center1: 5210 MHz
+	txpower 11.00 dBm
+== txpower 1400 mBm
+19:58:26 head 1871035 pending 0 dropped 3 skipped 162360 waits    22544, the longest 4194304 polls
+	channel 36 (5180 MHz), width: 80 MHz, center1: 5210 MHz
+	txpower 13.00 dBm
+== txpower 1700 mBm
+19:58:36 head 1918406 pending 48 dropped 3 skipped 162360 waits    22544, the longest 4194304 polls
+	channel 36 (5180 MHz), width: 80 MHz, center1: 5210 MHz
+	txpower 13.00 dBm
+== hostapd ch 36 [HT40+][SHORT-GI-20][SHORT-GI-40] vht80 42
+19:58:46 head 1966779 pending 80 dropped 3 skipped 162360 waits    22544, the longest 4194304 polls
+1797883129.891554: wl0-ap0: interface state COUNTRY_UPDATE->ENABLED
+1797883129.891589: wl0-ap0: AP-ENABLED 
+	channel 36 (5180 MHz), width: 80 MHz, center1: 5210 MHz
+	txpower 13.00 dBm
+== txpower 200 mBm
+19:59:12 head 2304768 pending 48 dropped 6 skipped 189420 waits    27575, the longest 4194304 polls
+	channel 36 (5180 MHz), width: 80 MHz, center1: 5210 MHz
+	txpower 2.00 dBm
+== hostapd stop
+19:59:23 head 2354635 pending 0 dropped 6 skipped 189420 waits    27575, the longest 4194304 polls
+stopped
+== end
+19:59:29 head 2363262 pending 0 dropped 6 skipped 189420 waits    27575, the longest 4194304 polls
+device   0000:01:00.0
+ring     0x311f20
+head     2363262
+tail     2363262
+pending  0
+capacity 16384
+dropped  6
+skipped  189420
+waits    27575, the longest 4194304 polls
+monitor  on (DBGDSCRext 0x02008006)
+debug    invasive NS:on S:on (DBGAUTHSTATUS 0x000000ff)

@@ -40,7 +40,7 @@ The 2.4 GHz trace is here. The 5 GHz trace is in
 | `traces/efw-rc-override-2g` | `0000:01:00.0` | 2.4 GHz | 24 runs, RC calibration read changed by K |
 | `../../bcm43664-rev4/asus-rt-ac86u/traces/efw-rc-override-5g` | `0001:01:00.0` | 5 GHz | 28 runs, RC calibration read changed by K |
 | `../../bcm43664-rev4/asus-rt-ac86u/traces/efw-5g-sta160` | `0001:01:00.0` | 5 GHz | a station: 5 joins to a 160 MHz AP on 36 and 100, 3 boots |
-| `traces/efw-2g-asus-fw` | `0000:01:00.0` | 2.4 GHz | Asus firmware 10.10.122.20: 1, 6, 11, 12, 13 at 20 MHz; 8+, 9+, 12-, 13-, 6-, 11- at 40 MHz |
+| `traces/efw-2g-asus-fw` | `0000:01:00.0` | 2.4 GHz | Asus firmware 10.10.122.20: 1, 6, 11, 12, 13 at 20 MHz; 8+, 9+, 12-, 13-, 6-, 11- at 40 MHz; a second boot; board-file country codes RO, DE, JP, US |
 | `../../bcm43664-rev4/asus-rt-ac86u/traces/efw-5g-asus-fw` | `0001:01:00.0` | 5 GHz | Asus firmware 10.10.122.20: 36-48 and 149-161 at 20, 40 and 80 MHz |
 
 All are in the format of `../../bcm43664-rev4/askey-rtv1907/traces/efw-full`:

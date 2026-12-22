@@ -47,3 +47,24 @@ Values set to 0 at capture: 33031 lines by `mask2.py`, 732 MAC parts and
 1036 SSID values by `scrub.py`, 698 Country elements by `ccscrub.py`, 8
 SHM reads with a MAC pair. At publication `maskpairs.py` set 2 more SHM
 reads to 0.
+
+## Second boot, and four board-file country codes (2026-12-22)
+
+One cold boot, then the same image loaded four times on the radio, each
+time with another `0:ccode` in the board file. `ap-2g-ccode-steps.log`
+is the step log of all four.
+
+| file | `0:ccode` | states |
+|---|---|---|
+| `ap-2g-ro.txt.gz` | RO | the states of `ap-2g.txt.gz` in the same order; then 1/20, 13/20, 8 and 14 dBm on the running 13/20 AP, a new 13/20 start at 14 dBm, 8 dBm and a new 13/20 start, 2 dBm, 13-/40, 13/20 |
+| `ap-2g-de.txt.gz` | DE | 11/20, 12/20, 13/20, 13-/40, 13/20 |
+| `ap-2g-jp.txt.gz` | JP | the same |
+| `ap-2g-us.txt.gz` | US | 11/20, 13/20 (refused by the firmware: "Set Channel failed: chspec=4109, -52", no TX), 1/20 |
+
+- All other states started with no `brcmfmac` error. 2 dBm except the
+  8 and 14 dBm steps above.
+- Records: 3949766 (RO), 1205117 (DE), 1216812 (JP), 520613 (US); no
+  record dropped. The DE, JP and US files start with `# ring restarted`.
+- The beacons carried the board-file country code; it is set to 0.
+- At publication `maskpairs.py` set to 0 more SHM reads: 17 (RO), 4
+  (JP).

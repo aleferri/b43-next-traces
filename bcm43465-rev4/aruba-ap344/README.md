@@ -26,6 +26,7 @@ The BCM43465 is a 4366c0 die, like the BCM43664 of `../../bcm43664-rev4`.
 | `traces/efw-5g-power` | 0 | 5 GHz | 48/20, 48-/40, 36/80; TX power steps up to 17 dBm |
 | `traces/efw-5g-tx` | 0 | 5 GHz | TX records only: 48/20 and 36/80 with one station and traffic |
 | `traces/efw-5g-ps` | 0 | 5 GHz | Asus firmware 10.10.122.20, a part of the records: 149/80, one station with power save and scans |
+| `traces/efw-5g-sta160` | 0 | 5 GHz | a station: joins to an AP on 44 at 160 MHz, with TX headers |
 
 All are in the format of `../../bcm43664-rev4/askey-rtv1907/traces/efw-full`:
 the lines of `efw-monitor-dbg` (b43-next-trace-tools `f3ed9ba`, ring magic
@@ -33,7 +34,8 @@ the lines of `efw-monitor-dbg` (b43-next-trace-tools `f3ed9ba`, ring magic
 `efw-5g-tx` and `efw-5g-ps` are from a newer tracer (ring magic `EFM3`)
 with time, DMA descriptor and frame copy lines, and keep only a part of
 the records. Their READMEs say which. `efw-5g-ps` has another firmware:
-the Asus 4366c0 image 10.10.122.20.
+the Asus 4366c0 image 10.10.122.20. `efw-5g-sta160`
+is from a newer tracer too, with DMA descriptor and frame copy lines.
 
 ## Capture method
 

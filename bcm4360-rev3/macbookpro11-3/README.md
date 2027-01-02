@@ -34,8 +34,6 @@ traffic. Each step starts with a `MARK` line of the same name.
 - The card's MAC address is 02:00:00:00:43:60 in the SROM reads (words 0x48-0x4a), with the CRC in word 0xe9
   recomputed. Everywhere else the values that hold a part of it are 0: one write to 0x08ec, four to the template port
   0x0134, three to SHM, and 42 writes and 34 reads in the object window with select 4.
-- SROM words 0xb6, 0xb7, 0xbe, 0xbf and 0xc6 are 0 in `srom.txt` and in the trace: they look like data of this one
-  board. The CRC in word 0xe9 covers this change too.
 - The ucode upload (10850 writes to 0x164 at 108.797-108.820 s) writes 0. The initvals that follow it are `wl`'s.
 - The `MAP` line of BAR2 is removed. `wl` maps BAR2 first and does not access it here, and `mmio2ops` takes the first
   `MAP` line as BAR0.

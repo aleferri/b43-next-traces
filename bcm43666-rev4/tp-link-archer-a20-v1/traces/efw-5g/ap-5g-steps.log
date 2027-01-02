@@ -1,0 +1,205 @@
+== AP setup
+seq 1228: wl -i eth6 status
+seq 1228: wl -i eth6 down
+seq 1228: wl -i eth6 ap 1
+seq 1228: wl -i eth6 country <country>
+== round 1, 36/20
+seq 1228: wl -i eth6 down
+seq 1228: wl -i eth6 chanspec 36/20
+Chanspec set to 0xd024
+seq 1228: wl -i eth6 up
+seq 90980: wl -i eth6 ssid <ssid>
+Setting SSID: "<ssid>"
+seq 150640: wl -i eth6 bss up
+    dropped 0, waits 1712
+seq 192749: wl -i eth6 chanspec
+36 (0xd024)
+seq 196170: wl -i eth6 bss
+up
+== round 1, 48/20
+seq 199011: wl -i eth6 down
+seq 201382: wl -i eth6 chanspec 48/20
+Chanspec set to 0xd030
+seq 201382: wl -i eth6 up
+seq 313736: wl -i eth6 ssid <ssid>
+Setting SSID: "<ssid>"
+seq 376685: wl -i eth6 bss up
+    dropped 0, waits 3777
+seq 408988: wl -i eth6 chanspec
+48 (0xd030)
+seq 410413: wl -i eth6 bss
+up
+== round 1, 36/40
+seq 410428: wl -i eth6 down
+seq 412781: wl -i eth6 chanspec 36/40
+Chanspec set to 0xd826
+seq 412781: wl -i eth6 up
+seq 536313: wl -i eth6 ssid <ssid>
+Setting SSID: "<ssid>"
+seq 597766: wl -i eth6 bss up
+    dropped 0, waits 5888
+seq 639491: wl -i eth6 chanspec
+36l (0xd826)
+seq 642999: wl -i eth6 bss
+up
+== round 1, 36/80
+seq 644758: wl -i eth6 down
+seq 647111: wl -i eth6 chanspec 36/80
+Chanspec set to 0xe02a
+seq 647111: wl -i eth6 up
+seq 802833: wl -i eth6 ssid <ssid>
+Setting SSID: "<ssid>"
+seq 903694: wl -i eth6 bss up
+    dropped 0, waits 9293
+seq 947266: wl -i eth6 chanspec
+36/80 (0xe02a)
+seq 949091: wl -i eth6 bss
+up
+== round 1, 149/20
+seq 950860: wl -i eth6 down
+seq 953213: wl -i eth6 chanspec 149/20
+Chanspec set to 0xd095
+seq 953213: wl -i eth6 up
+seq 1070235: wl -i eth6 ssid <ssid>
+Setting SSID: "<ssid>"
+seq 1138921: wl -i eth6 bss up
+    dropped 0, waits 11339
+seq 1207661: wl -i eth6 chanspec
+149 (0xd095)
+seq 1211886: wl -i eth6 bss
+up
+== round 1, 153/20
+seq 1216549: wl -i eth6 down
+seq 1218935: wl -i eth6 chanspec 153/20
+Chanspec set to 0xd099
+seq 1218935: wl -i eth6 up
+seq 1333262: wl -i eth6 ssid <ssid>
+Setting SSID: "<ssid>"
+seq 1394153: wl -i eth6 bss up
+    dropped 0, waits 13346
+seq 1427336: wl -i eth6 chanspec
+153 (0xd099)
+seq 1430407: wl -i eth6 bss
+up
+== round 1, 157/20
+seq 1431501: wl -i eth6 down
+seq 1433939: wl -i eth6 chanspec 157/20
+Chanspec set to 0xd09d
+seq 1433939: wl -i eth6 up
+seq 1552669: wl -i eth6 ssid <ssid>
+Setting SSID: "<ssid>"
+seq 1616707: wl -i eth6 bss up
+    dropped 0, waits 15374
+seq 1759399: wl -i eth6 chanspec
+157 (0xd09d)
+seq 1778818: wl -i eth6 bss
+up
+== round 1, 161/20
+seq 1782948: wl -i eth6 down
+seq 1785330: wl -i eth6 chanspec 161/20
+Chanspec set to 0xd0a1
+seq 1785330: wl -i eth6 up
+seq 1904554: wl -i eth6 ssid <ssid>
+Setting SSID: "<ssid>"
+seq 1970360: wl -i eth6 bss up
+    dropped 0, waits 17428
+seq 2038454: wl -i eth6 chanspec
+161 (0xd0a1)
+seq 2041772: wl -i eth6 bss
+up
+== round 1, 149/40
+seq 2045052: wl -i eth6 down
+seq 2047453: wl -i eth6 chanspec 149/40
+Chanspec set to 0xd897
+seq 2047453: wl -i eth6 up
+seq 2162148: wl -i eth6 ssid <ssid>
+Setting SSID: "<ssid>"
+seq 2223758: wl -i eth6 bss up
+    dropped 0, waits 19511
+seq 2296258: wl -i eth6 chanspec
+149l (0xd897)
+seq 2303156: wl -i eth6 bss
+up
+== round 1, 157/40
+seq 2303194: wl -i eth6 down
+seq 2305564: wl -i eth6 chanspec 157/40
+Chanspec set to 0xd89f
+seq 2305564: wl -i eth6 up
+seq 2426384: wl -i eth6 ssid <ssid>
+Setting SSID: "<ssid>"
+seq 2495991: wl -i eth6 bss up
+    dropped 0, waits 21602
+seq 2662776: wl -i eth6 chanspec
+157l (0xd89f)
+seq 2682573: wl -i eth6 bss
+up
+== round 1, 149/80
+seq 2709747: wl -i eth6 down
+seq 2712133: wl -i eth6 chanspec 149/80
+Chanspec set to 0xe09b
+seq 2712133: wl -i eth6 up
+seq 2886488: wl -i eth6 ssid <ssid>
+Setting SSID: "<ssid>"
+seq 3041946: wl -i eth6 bss up
+    dropped 0, waits 24859
+seq 3250075: wl -i eth6 chanspec
+149/80 (0xe09b)
+seq 3275009: wl -i eth6 bss
+up
+== round 1, 153/80
+seq 3310737: wl -i eth6 down
+seq 3313124: wl -i eth6 chanspec 153/80
+Chanspec set to 0xe19b
+seq 3313124: wl -i eth6 up
+seq 3477279: wl -i eth6 ssid <ssid>
+Setting SSID: "<ssid>"
+seq 3623434: wl -i eth6 bss up
+    dropped 0, waits 28118
+seq 3794912: wl -i eth6 chanspec
+153/80 (0xe19b)
+seq 3855566: wl -i eth6 bss
+up
+== round 1, 157/80
+seq 3886162: wl -i eth6 down
+seq 3888549: wl -i eth6 chanspec 157/80
+Chanspec set to 0xe29b
+seq 3888549: wl -i eth6 up
+seq 4042876: wl -i eth6 ssid <ssid>
+Setting SSID: "<ssid>"
+seq 4157182: wl -i eth6 bss up
+    dropped 0, waits 31361
+seq 4407717: wl -i eth6 chanspec
+157/80 (0xe29b)
+seq 4446753: wl -i eth6 bss
+up
+== round 1, 161/80
+seq 4536534: wl -i eth6 down
+seq 4538903: wl -i eth6 chanspec 161/80
+Chanspec set to 0xe39b
+seq 4538903: wl -i eth6 up
+seq 4859899: wl -i eth6 ssid <ssid>
+Setting SSID: "<ssid>"
+seq 5138408: wl -i eth6 bss up
+    dropped 0, waits 34615
+seq 5418312: wl -i eth6 chanspec
+161/80 (0xe39b)
+seq 5443513: wl -i eth6 bss
+up
+seq 5449731: wl -i eth6 down
+RADIO_DOWN=1
+== end
+device   0000:01:00.0
+ring     0x316fe0
+allow    read_allow=1 fw_loaded=1 target_downloaded=1 live=1 failed=0
+dhd      gate open
+head     5452116
+tail     5452116
+pending  0
+capacity 16384
+dropped  0
+skipped  200250
+waits    34615, the longest 13265593 polls
+override 0 loads given another value
+txd lost 0 descriptors or frame copies not recorded
+monitor  on (DBGDSCRext 0x02008002)
+debug    invasive NS:on S:on (DBGAUTHSTATUS 0x000000ff)
